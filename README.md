@@ -290,3 +290,17 @@ GitHub: [Harshith-K259](https://github.com/Harshith-K259)
 ## License
 
 This project is currently available as a portfolio project. A formal open-source license can be added separately if required.
+---
+
+## Application Screenshots
+
+### WorkMate AI Interface
+
+![WorkMate AI Screenshot 1](screenshots/Screenshot%202026-12-30%20100451.png)
+
+![WorkMate AI Screenshot 2](screenshots/Screenshot%202026-12-30%20100547.png)
+
+![WorkMate AI Screenshot 3](screenshots/Screenshot%202026-12-30%20100613.png)
+
+![WorkMate AI Screenshot 4](screenshots/Screenshot%202026-12-30%20100638.png)
+
