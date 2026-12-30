@@ -1,0 +1,201 @@
+[
+    {
+        "question": "What are the company working hours?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_2"
+        ]
+    },
+    {
+        "question": "When can employees take their lunch break?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_2"
+        ]
+    },
+    {
+        "question": "How many sick leave days do employees receive?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_5",
+            "chunk_6"
+        ]
+    },
+    {
+        "question": "What should I do if my laptop stops working?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_4"
+        ]
+    },
+    {
+        "question": "How many casual leave days are provided?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_5"
+        ]
+    },
+    {
+        "question": "Who should I contact for payroll questions?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_3",
+            "chunk_4"
+        ]
+    },
+    {
+        "question": "Can employees work remotely?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_7"
+        ]
+    },
+    {
+        "question": "What is the company's stock market valuation?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What is the CEO's name?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What is the salary of a senior software developer?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What time does the workday begin?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_2"
+        ]
+    },
+    {
+        "question": "What time does the workday end?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_2"
+        ]
+    },
+    {
+        "question": "How long is the lunch break?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_2"
+        ]
+    },
+    {
+        "question": "During what time period can employees take lunch?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_2"
+        ]
+    },
+    {
+        "question": "How many days per year can employees take casual leave?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_5"
+        ]
+    },
+    {
+        "question": "How many days of sick leave are available annually?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_5",
+            "chunk_6"
+        ]
+    },
+    {
+        "question": "Which team handles laptop and network problems?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_4"
+        ]
+    },
+    {
+        "question": "What email address should I use for payroll queries?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_3",
+            "chunk_4"
+        ]
+    },
+    {
+        "question": "What security measures should employees use for their accounts?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_9"
+        ]
+    },
+    {
+        "question": "Is multi-factor authentication required or recommended?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_9"
+        ]
+    },
+    {
+        "question": "What is the company's official annual revenue?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "How many employees work at the company?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What is the company's office street address?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "Who is the head of the engineering department?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What is the company's exact promotion policy?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What happens during employee onboarding?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_11"
+        ]
+    },
+    {
+        "question": "Are new employees assigned a mentor?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_11",
+            "chunk_12"
+        ]
+    },
+    {
+        "question": "What does the handbook say about document control?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_12"
+        ]
+    },
+    {
+        "question": "Can employees take sick leave on consecutive days?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_6"
+        ]
+    },
+    {
+        "question": "What supporting documentation may be requested for a long sick leave absence?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_6"
+        ]
+    }
+]

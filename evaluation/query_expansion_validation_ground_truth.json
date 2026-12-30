@@ -1,0 +1,99 @@
+[
+    {
+        "question": "How many casual leave days do full-time employees receive?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_5"
+        ]
+    },
+    {
+        "question": "When can an employee be asked for medical documentation?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_6"
+        ]
+    },
+    {
+        "question": "Where can employees find the yearly holiday schedule?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_6"
+        ]
+    },
+    {
+        "question": "What equipment and connection should remote employees use?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_7"
+        ]
+    },
+    {
+        "question": "How many working days are allowed to report a payslip error?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_7",
+            "chunk_8"
+        ]
+    },
+    {
+        "question": "What authentication protection should employees enable?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_9"
+        ]
+    },
+    {
+        "question": "Where should employees save company documents?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_9"
+        ]
+    },
+    {
+        "question": "What should employees do after accidentally disclosing company information?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_10"
+        ]
+    },
+    {
+        "question": "What should new employees accomplish during their first month?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_11"
+        ]
+    },
+    {
+        "question": "Who can help a new employee understand internal tools and processes?",
+        "should_retrieve": true,
+        "relevant_chunk_ids": [
+            "chunk_11",
+            "chunk_12"
+        ]
+    },
+    {
+        "question": "What is the company's annual performance bonus amount?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "How many days of bereavement leave are available?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What is the company's stock-option vesting schedule?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What is the monthly internet reimbursement limit?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    },
+    {
+        "question": "What is the employee relocation allowance?",
+        "should_retrieve": false,
+        "relevant_chunk_ids": []
+    }
+]

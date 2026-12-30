@@ -1,0 +1,1232 @@
+{
+    "experiment": "Automatic LLM query expansion validation",
+    "llm_model": "openrouter/free",
+    "embedding_model": "all-MiniLM-L6-v2",
+    "collection": "employee_handbook",
+    "question_count": 15,
+    "answerable_question_count": 10,
+    "unanswerable_question_count": 5,
+    "rrf_constant": 60,
+    "top_k_bm25": 5,
+    "top_k_semantic": 5,
+    "top_k_final": 3,
+    "expanded_queries": {
+        "How many casual leave days do full-time employees receive?": "casual leave days entitlement for full-time employees number of days",
+        "When can an employee be asked for medical documentation?": "employee medical documentation request employer rights circumstances requirements ADA FMLA sick leave disability accommodation reasonable accommodation medical certification doctor's note health information privacy HIPAA employer obligations legal compliance",
+        "Where can employees find the yearly holiday schedule?": "Where can staff access the annual holiday calendar company holidays observed holidays time off schedule",
+        "What equipment and connection should remote employees use?": "What hardware and network connection are recommended for remote employees?",
+        "How many working days are allowed to report a payslip error?": "payslip error reporting deadline business days notification",
+        "What authentication protection should employees enable?": "What authentication protection should employees enable - authentication methods, multi-factor authentication, two-factor authentication, single sign-on, biometric authentication, password managers",
+        "Where should employees save company documents?": "Where should employees store company files best practices",
+        "What should employees do after accidentally disclosing company information?": "What are the recommended actions and protocols for employees who accidentally disclose confidential company information, including immediate containment, notification to HR/management, assessment of impact, and compliance with data‑protection policies?",
+        "What should new employees accomplish during their first month?": "new hire onboarding plan first 30 days new employee goals and milestones",
+        "Who can help a new employee understand internal tools and processes?": "new hire new employee onboarding buddy mentor assist learn internal tools systems processes procedures SOPs training support",
+        "What is the company's annual performance bonus amount?": "company annual performance bonus compensation amount pay yearly",
+        "How many days of bereavement leave are available?": "bereavement leave days available entitlement duration policy grievance funeral compassionate leave allocation",
+        "What is the company's stock-option vesting schedule?": "What is the company's stock option vesting schedule equity compensation plan vesting terms",
+        "What is the monthly internet reimbursement limit?": "monthly internet reimbursement cap",
+        "What is the employee relocation allowance?": "employee relocation allowance definition relocation allowance relocation payment relocation package policy relocation benefits"
+    },
+    "summary": {
+        "Original query": {
+            "BM25": {
+                "precision": 0.36666666666666664,
+                "recall": 0.9,
+                "mrr": 0.7833333333333333,
+                "ndcg": 0.8130929753571458
+            },
+            "Semantic": {
+                "precision": 0.4,
+                "recall": 1.0,
+                "mrr": 0.95,
+                "ndcg": 0.9630929753571458
+            },
+            "Hybrid RRF": {
+                "precision": 0.36666666666666664,
+                "recall": 0.9,
+                "mrr": 0.9,
+                "ndcg": 0.9
+            }
+        },
+        "Expanded query": {
+            "BM25": {
+                "precision": 0.4,
+                "recall": 1.0,
+                "mrr": 0.9,
+                "ndcg": 0.9181580296291102
+            },
+            "Semantic": {
+                "precision": 0.4,
+                "recall": 1.0,
+                "mrr": 1.0,
+                "ndcg": 1.0
+            },
+            "Hybrid RRF": {
+                "precision": 0.4,
+                "recall": 1.0,
+                "mrr": 1.0,
+                "ndcg": 0.9919720789148186
+            }
+        }
+    },
+    "details": {
+        "Original query": [
+            {
+                "question": "How many casual leave days do full-time employees receive?",
+                "should_retrieve": true,
+                "search_query": "How many casual leave days do full-time employees receive?",
+                "relevant_chunk_ids": [
+                    "chunk_5"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_3"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_2"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "When can an employee be asked for medical documentation?",
+                "should_retrieve": true,
+                "search_query": "When can an employee be asked for medical documentation?",
+                "relevant_chunk_ids": [
+                    "chunk_6"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_8",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_12",
+                            "chunk_3"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_12",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Where can employees find the yearly holiday schedule?",
+                "should_retrieve": true,
+                "search_query": "Where can employees find the yearly holiday schedule?",
+                "relevant_chunk_ids": [
+                    "chunk_6"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_6",
+                            "chunk_5"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.5,
+                        "ndcg_at_3": 0.6309297535714575
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_7",
+                            "chunk_2"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_2",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What equipment and connection should remote employees use?",
+                "should_retrieve": true,
+                "search_query": "What equipment and connection should remote employees use?",
+                "relevant_chunk_ids": [
+                    "chunk_7"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_6",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_9",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_9",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "How many working days are allowed to report a payslip error?",
+                "should_retrieve": true,
+                "search_query": "How many working days are allowed to report a payslip error?",
+                "relevant_chunk_ids": [
+                    "chunk_7",
+                    "chunk_8"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_7",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_7",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_7",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What authentication protection should employees enable?",
+                "should_retrieve": true,
+                "search_query": "What authentication protection should employees enable?",
+                "relevant_chunk_ids": [
+                    "chunk_9"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_11",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_4",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_7",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Where should employees save company documents?",
+                "should_retrieve": true,
+                "search_query": "Where should employees save company documents?",
+                "relevant_chunk_ids": [
+                    "chunk_9"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_8",
+                            "chunk_5"
+                        ],
+                        "precision_at_3": 0.0,
+                        "recall_at_3": 0.0,
+                        "mrr_at_3": 0.0,
+                        "ndcg_at_3": 0.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_9",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.5,
+                        "ndcg_at_3": 0.6309297535714575
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_8",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.0,
+                        "recall_at_3": 0.0,
+                        "mrr_at_3": 0.0,
+                        "ndcg_at_3": 0.0
+                    }
+                }
+            },
+            {
+                "question": "What should employees do after accidentally disclosing company information?",
+                "should_retrieve": true,
+                "search_query": "What should employees do after accidentally disclosing company information?",
+                "relevant_chunk_ids": [
+                    "chunk_10"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_11",
+                            "chunk_10"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.3333333333333333,
+                        "ndcg_at_3": 0.5
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_8",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_8",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What should new employees accomplish during their first month?",
+                "should_retrieve": true,
+                "search_query": "What should new employees accomplish during their first month?",
+                "relevant_chunk_ids": [
+                    "chunk_11"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_7",
+                            "chunk_12"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_7",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_7",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Who can help a new employee understand internal tools and processes?",
+                "should_retrieve": true,
+                "search_query": "Who can help a new employee understand internal tools and processes?",
+                "relevant_chunk_ids": [
+                    "chunk_11",
+                    "chunk_12"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_10"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_11",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What is the company's annual performance bonus amount?",
+                "should_retrieve": false,
+                "search_query": "What is the company's annual performance bonus amount?",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_7",
+                            "chunk_3"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_6",
+                            "chunk_7"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_7",
+                            "chunk_1"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "How many days of bereavement leave are available?",
+                "should_retrieve": false,
+                "search_query": "How many days of bereavement leave are available?",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_8"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_5",
+                            "chunk_7"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_7"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "What is the company's stock-option vesting schedule?",
+                "should_retrieve": false,
+                "search_query": "What is the company's stock-option vesting schedule?",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_7",
+                            "chunk_3"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_5",
+                            "chunk_7"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_7",
+                            "chunk_5"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "What is the monthly internet reimbursement limit?",
+                "should_retrieve": false,
+                "search_query": "What is the monthly internet reimbursement limit?",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_11",
+                            "chunk_10"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_8",
+                            "chunk_6"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_12",
+                            "chunk_7"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "What is the employee relocation allowance?",
+                "should_retrieve": false,
+                "search_query": "What is the employee relocation allowance?",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_6",
+                            "chunk_7"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_7"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_7",
+                            "chunk_1"
+                        ]
+                    }
+                }
+            }
+        ],
+        "Expanded query": [
+            {
+                "question": "How many casual leave days do full-time employees receive?",
+                "should_retrieve": true,
+                "search_query": "casual leave days entitlement for full-time employees number of days",
+                "relevant_chunk_ids": [
+                    "chunk_5"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_3"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "When can an employee be asked for medical documentation?",
+                "should_retrieve": true,
+                "search_query": "employee medical documentation request employer rights circumstances requirements ADA FMLA sick leave disability accommodation reasonable accommodation medical certification doctor's note health information privacy HIPAA employer obligations legal compliance",
+                "relevant_chunk_ids": [
+                    "chunk_6"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.5,
+                        "ndcg_at_3": 0.6309297535714575
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_1",
+                            "chunk_5"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_5",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Where can employees find the yearly holiday schedule?",
+                "should_retrieve": true,
+                "search_query": "Where can staff access the annual holiday calendar company holidays observed holidays time off schedule",
+                "relevant_chunk_ids": [
+                    "chunk_6"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_3",
+                            "chunk_2"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_7",
+                            "chunk_3"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_3",
+                            "chunk_2"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What equipment and connection should remote employees use?",
+                "should_retrieve": true,
+                "search_query": "What hardware and network connection are recommended for remote employees?",
+                "relevant_chunk_ids": [
+                    "chunk_7"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_6",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_9",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_4",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "How many working days are allowed to report a payslip error?",
+                "should_retrieve": true,
+                "search_query": "payslip error reporting deadline business days notification",
+                "relevant_chunk_ids": [
+                    "chunk_7",
+                    "chunk_8"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_4",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 0.9197207891481876
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_7",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_4",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 0.9197207891481876
+                    }
+                }
+            },
+            {
+                "question": "What authentication protection should employees enable?",
+                "should_retrieve": true,
+                "search_query": "What authentication protection should employees enable - authentication methods, multi-factor authentication, two-factor authentication, single sign-on, biometric authentication, password managers",
+                "relevant_chunk_ids": [
+                    "chunk_9"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_5",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_4",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_4",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Where should employees save company documents?",
+                "should_retrieve": true,
+                "search_query": "Where should employees store company files best practices",
+                "relevant_chunk_ids": [
+                    "chunk_9"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_10",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_1",
+                            "chunk_12"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_10",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What should employees do after accidentally disclosing company information?",
+                "should_retrieve": true,
+                "search_query": "What are the recommended actions and protocols for employees who accidentally disclose confidential company information, including immediate containment, notification to HR/management, assessment of impact, and compliance with data‑protection policies?",
+                "relevant_chunk_ids": [
+                    "chunk_10"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_1",
+                            "chunk_10",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.5,
+                        "ndcg_at_3": 0.6309297535714575
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_9",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_9",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What should new employees accomplish during their first month?",
+                "should_retrieve": true,
+                "search_query": "new hire onboarding plan first 30 days new employee goals and milestones",
+                "relevant_chunk_ids": [
+                    "chunk_11"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_2"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_1",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_5",
+                            "chunk_12"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Who can help a new employee understand internal tools and processes?",
+                "should_retrieve": true,
+                "search_query": "new hire new employee onboarding buddy mentor assist learn internal tools systems processes procedures SOPs training support",
+                "relevant_chunk_ids": [
+                    "chunk_11",
+                    "chunk_12"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What is the company's annual performance bonus amount?",
+                "should_retrieve": false,
+                "search_query": "company annual performance bonus compensation amount pay yearly",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_12",
+                            "chunk_10"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_6",
+                            "chunk_7"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_8",
+                            "chunk_12"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "How many days of bereavement leave are available?",
+                "should_retrieve": false,
+                "search_query": "bereavement leave days available entitlement duration policy grievance funeral compassionate leave allocation",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_3"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_6",
+                            "chunk_5",
+                            "chunk_8"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_6",
+                            "chunk_3"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "What is the company's stock-option vesting schedule?",
+                "should_retrieve": false,
+                "search_query": "What is the company's stock option vesting schedule equity compensation plan vesting terms",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_7",
+                            "chunk_3"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_8",
+                            "chunk_6"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_5",
+                            "chunk_7"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "What is the monthly internet reimbursement limit?",
+                "should_retrieve": false,
+                "search_query": "monthly internet reimbursement cap",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_11",
+                            "chunk_10"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_8",
+                            "chunk_6"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_12",
+                            "chunk_7"
+                        ]
+                    }
+                }
+            },
+            {
+                "question": "What is the employee relocation allowance?",
+                "should_retrieve": false,
+                "search_query": "employee relocation allowance definition relocation allowance relocation payment relocation package policy relocation benefits",
+                "relevant_chunk_ids": [],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_7",
+                            "chunk_5"
+                        ]
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_1",
+                            "chunk_5",
+                            "chunk_8"
+                        ]
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_5",
+                            "chunk_7"
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+}

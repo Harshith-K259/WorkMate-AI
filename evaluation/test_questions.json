@@ -1,0 +1,153 @@
+
+[
+    {
+        "question": "What are the company working hours?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "When can employees take their lunch break?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "How many sick leave days do employees receive?",
+        "expected_pages": [2],
+        "should_retrieve": true
+    },
+    {
+        "question": "What should I do if my laptop stops working?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "How many casual leave days are provided?",
+        "expected_pages": [2],
+        "should_retrieve": true
+    },
+    {
+        "question": "Who should I contact for payroll questions?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "Can employees work remotely?",
+        "expected_pages": [2],
+        "should_retrieve": true
+    },
+    {
+        "question": "What is the company's stock market valuation?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "What is the CEO's name?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "What is the salary of a senior software developer?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "What time does the workday begin?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "What time does the workday end?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "How long is the lunch break?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "During what time period can employees take lunch?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "How many days per year can employees take casual leave?",
+        "expected_pages": [2],
+        "should_retrieve": true
+    },
+    {
+        "question": "How many days of sick leave are available annually?",
+        "expected_pages": [2],
+        "should_retrieve": true
+    },
+    {
+        "question": "Which team handles laptop and network problems?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "What email address should I use for payroll queries?",
+        "expected_pages": [1],
+        "should_retrieve": true
+    },
+    {
+        "question": "What security measures should employees use for their accounts?",
+        "expected_pages": [3],
+        "should_retrieve": true
+    },
+    {
+        "question": "Is multi-factor authentication required or recommended?",
+        "expected_pages": [3],
+        "should_retrieve": true
+    },
+    {
+        "question": "What is the company's official annual revenue?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "How many employees work at the company?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "What is the company's office street address?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "Who is the head of the engineering department?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "What is the company's exact promotion policy?",
+        "expected_pages": [],
+        "should_retrieve": false
+    },
+    {
+        "question": "What happens during employee onboarding?",
+        "expected_pages": [3],
+        "should_retrieve": true
+    },
+    {
+        "question": "Are new employees assigned a mentor?",
+        "expected_pages": [3],
+        "should_retrieve": true
+    },
+    {
+        "question": "What does the handbook say about document control?",
+        "expected_pages": [3],
+        "should_retrieve": true
+    },
+    {
+        "question": "Can employees take sick leave on consecutive days?",
+        "expected_pages": [2],
+        "should_retrieve": true
+    },
+    {
+        "question": "What supporting documentation may be requested for a long sick leave absence?",
+        "expected_pages": [2],
+        "should_retrieve": true
+    }
+]

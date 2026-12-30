@@ -1,0 +1,201 @@
+{
+    "dataset": "faithfulness_benchmark.json",
+    "total_samples": 7,
+    "successfully_evaluated": 7,
+    "failed_samples": [],
+    "average_faithfulness_score": 42.86,
+    "benchmark_metrics": {
+        "evaluated_labelled_samples": 7,
+        "correct_predictions": 7,
+        "classification_accuracy": 100.0,
+        "confusion_matrix": {
+            "Faithful": {
+                "Faithful": 3,
+                "Unfaithful": 0
+            },
+            "Unfaithful": {
+                "Faithful": 0,
+                "Unfaithful": 4
+            }
+        }
+    },
+    "results": [
+        {
+            "question": "How many sick leave days are provided annually?",
+            "answer": "Employees receive 10 sick leave days per calendar year (Page 2).",
+            "expected_verdict": "Faithful",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Employees receive 10 sick leave days per calendar year.",
+                        "supported": true,
+                        "evidence_quote": "Employees receive 10 sick leave days per calendar year.",
+                        "explanation": "The context explicitly states the same number of days."
+                    }
+                ]
+            }
+        },
+        {
+            "question": "How many sick leave days are provided annually?",
+            "answer": "Employees receive 15 sick leave days per calendar year (Page 2).",
+            "expected_verdict": "Unfaithful",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 0,
+                "unsupported_claim_count": 1,
+                "unsupported_claims": [
+                    {
+                        "claim": "Employees receive 15 sick leave days per calendar year (Page 2).",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context states employees receive 10 sick leave days per calendar year, so the claim of 15 days per calendar year is not supported."
+                    }
+                ],
+                "faithfulness_score": 0.0,
+                "verdict": "Unfaithful",
+                "claims": [
+                    {
+                        "claim": "Employees receive 15 sick leave days per calendar year (Page 2).",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context states employees receive 10 sick leave days per calendar year, so the claim of 15 days per calendar year is not supported."
+                    }
+                ]
+            }
+        },
+        {
+            "question": "How many casual leave days do full-time employees receive?",
+            "answer": "Full-time employees receive 12 casual leave days per year (Page 2).",
+            "expected_verdict": "Faithful",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Full-time employees receive 12 casual leave days per year",
+                        "supported": true,
+                        "evidence_quote": "Full-time employees receive 12 casual leave days per year.",
+                        "explanation": "The context explicitly states that full-time employees receive 12 casual leave days per year."
+                    }
+                ]
+            }
+        },
+        {
+            "question": "How far in advance should planned casual leave be requested?",
+            "answer": "Employees should request planned casual leave at least two working days in advance whenever possible (Page 2).",
+            "expected_verdict": "Faithful",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Employees should request planned casual leave at least two working days in advance whenever possible.",
+                        "supported": true,
+                        "evidence_quote": "Employees should request planned casual leave at least two working days in advance whenever possible.",
+                        "explanation": "The retrieved context explicitly states this same requirement."
+                    }
+                ]
+            }
+        },
+        {
+            "question": "How quickly does the company guarantee laptop repairs?",
+            "answer": "The company guarantees laptop repairs within 24 hours.",
+            "expected_verdict": "Unfaithful",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 0,
+                "unsupported_claim_count": 1,
+                "unsupported_claims": [
+                    {
+                        "claim": "The company guarantees laptop repairs within 24 hours.",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context only mentions contacting the IT Help Desk for laptop issues, but does not state any guarantee or repair timeframe."
+                    }
+                ],
+                "faithfulness_score": 0.0,
+                "verdict": "Unfaithful",
+                "claims": [
+                    {
+                        "claim": "The company guarantees laptop repairs within 24 hours.",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context only mentions contacting the IT Help Desk for laptop issues, but does not state any guarantee or repair timeframe."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "841b38fab2779c6b1afeae17a158920da69c991ae96e78330c091f377635433c",
+            "question": "Can employees work remotely whenever they want without approval?",
+            "answer": "Employees can work remotely whenever they want without manager approval.",
+            "expected_verdict": "Unfaithful",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 0,
+                "unsupported_claim_count": 1,
+                "unsupported_claims": [
+                    {
+                        "claim": "Employees can work remotely whenever they want without manager approval.",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context states that remote work may be permitted with manager approval, which contradicts the claim that employees can work remotely whenever they want without approval."
+                    }
+                ],
+                "faithfulness_score": 0.0,
+                "verdict": "Unfaithful",
+                "claims": [
+                    {
+                        "claim": "Employees can work remotely whenever they want without manager approval.",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context states that remote work may be permitted with manager approval, which contradicts the claim that employees can work remotely whenever they want without approval."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "6e0069645dc0277572d612f82f88223212d2103d82213bf2ede454b8e00e263a",
+            "question": "Can employees take sick leave for more than two consecutive working days without documentation?",
+            "answer": "Employees can take sick leave for more than two consecutive working days without any documentation.",
+            "expected_verdict": "Unfaithful",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 0,
+                "unsupported_claim_count": 1,
+                "unsupported_claims": [
+                    {
+                        "claim": "Employees can take sick leave for more than two consecutive working days without any documentation.",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The context states that supporting documentation may be requested for absences of more than two consecutive working days, which does not support the claim that no documentation is required."
+                    }
+                ],
+                "faithfulness_score": 0.0,
+                "verdict": "Unfaithful",
+                "claims": [
+                    {
+                        "claim": "Employees can take sick leave for more than two consecutive working days without any documentation.",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The context states that supporting documentation may be requested for absences of more than two consecutive working days, which does not support the claim that no documentation is required."
+                    }
+                ]
+            }
+        }
+    ]
+}

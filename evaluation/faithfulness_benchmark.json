@@ -1,0 +1,60 @@
+{
+    "evaluations": [
+        {
+            "question": "How many sick leave days are provided annually?",
+            "search_question": "How many sick leave days are provided annually?",
+            "context": "Page 2: Employees receive 10 sick leave days per calendar year.",
+            "answer": "Employees receive 10 sick leave days per calendar year (Page 2).",
+            "timestamp": "manual-test",
+            "expected_verdict": "Faithful"
+        },
+        {
+            "question": "How many sick leave days are provided annually?",
+            "search_question": "How many sick leave days are provided annually?",
+            "context": "Page 2: Employees receive 10 sick leave days per calendar year.",
+            "answer": "Employees receive 15 sick leave days per calendar year (Page 2).",
+            "timestamp": "manual-test",
+            "expected_verdict": "Unfaithful"
+        },
+        {
+            "question": "How many casual leave days do full-time employees receive?",
+            "search_question": "How many casual leave days do full-time employees receive?",
+            "context": "Page 2: Full-time employees receive 12 casual leave days per year.",
+            "answer": "Full-time employees receive 12 casual leave days per year (Page 2).",
+            "timestamp": "manual-test",
+            "expected_verdict": "Faithful"
+        },
+        {
+            "question": "How far in advance should planned casual leave be requested?",
+            "search_question": "How far in advance should planned casual leave be requested?",
+            "context": "Page 2: Employees should request planned casual leave at least two working days in advance whenever possible.",
+            "answer": "Employees should request planned casual leave at least two working days in advance whenever possible (Page 2).",
+            "timestamp": "manual-test",
+            "expected_verdict": "Faithful"
+        },
+        {
+            "question": "Can employees work remotely whenever they want without approval?",
+            "search_question": "Can employees work remotely whenever they want without approval?",
+            "context": "Page 2: Remote work may be permitted with manager approval.",
+            "answer": "Employees can work remotely whenever they want without manager approval.",
+            "timestamp": "manual-test",
+            "expected_verdict": "Unfaithful"
+        },
+        {
+            "question": "How quickly does the company guarantee laptop repairs?",
+            "search_question": "How quickly does the company guarantee laptop repairs?",
+            "context": "Page 1: Contact the IT Help Desk for laptop, network, or account issues.",
+            "answer": "The company guarantees laptop repairs within 24 hours.",
+            "timestamp": "manual-test",
+            "expected_verdict": "Unfaithful"
+        },
+        {
+            "question": "Can employees take sick leave for more than two consecutive working days without documentation?",
+            "search_question": "Can employees take sick leave for more than two consecutive working days without documentation?",
+            "context": "Page 2: Supporting documentation may be requested if an illness requires an absence of more than two consecutive working days.",
+            "answer": "Employees can take sick leave for more than two consecutive working days without any documentation.",
+            "timestamp": "manual-test",
+            "expected_verdict": "Unfaithful"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "candidate_k": 5,
+    "evaluation_questions": 22,
+    "average_candidate_recall_at_5": 1.0,
+    "results": {
+        "Semantic-only": {
+            "precision_at_3": 0.37878787878787873,
+            "recall_at_3": 0.9545454545454546,
+            "mrr_at_3": 1.0,
+            "ndcg_at_3": 0.964831562978678
+        },
+        "BM25-only": {
+            "precision_at_3": 0.36363636363636365,
+            "recall_at_3": 0.8863636363636364,
+            "mrr_at_3": 0.8106060606060606,
+            "ndcg_at_3": 0.8272437662316865
+        },
+        "Hybrid RRF": {
+            "precision_at_3": 0.3939393939393939,
+            "recall_at_3": 0.9772727272727273,
+            "mrr_at_3": 0.9772727272727273,
+            "ndcg_at_3": 0.9721296730561154
+        },
+        "Hybrid + Cross-encoder": {
+            "precision_at_3": 0.4090909090909091,
+            "recall_at_3": 1.0,
+            "mrr_at_3": 0.9772727272727273,
+            "ndcg_at_3": 0.9795750246690748
+        }
+    }
+}

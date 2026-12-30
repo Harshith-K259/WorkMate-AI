@@ -1,0 +1,110 @@
+{
+    "evaluation_type": "Held-out Fact-Level Answer Quality",
+    "dataset_summary": {
+        "total_questions": 15,
+        "answerable_questions": 10,
+        "unanswerable_questions": 5,
+        "total_required_facts": 26
+    },
+    "fact_level_metrics": {
+        "supported_facts": 26,
+        "unsupported_facts": 0,
+        "micro_fact_coverage": 1.0,
+        "macro_fact_coverage": 1.0
+    },
+    "refusal_metrics": {
+        "correct_refusals": 5,
+        "refusal_accuracy": 1.0
+    },
+    "answerability_metrics": {
+        "correct_decisions": 15,
+        "decision_accuracy": 1.0,
+        "answerable_recall": 1.0,
+        "unanswerable_rejection_rate": 1.0,
+        "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 5,
+            "false_positive": 0,
+            "false_negative": 0
+        }
+    },
+    "question_level_results": [
+        {
+            "question": "What should someone do if their job requires a schedule different from the standard one?",
+            "required_facts": 2,
+            "supported_facts": 2,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "Through which system should staff record their daily attendance?",
+            "required_facts": 1,
+            "supported_facts": 1,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "How early should planned casual leave be requested?",
+            "required_facts": 2,
+            "supported_facts": 2,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "What should an employee do before booking non-refundable travel when planning time off?",
+            "required_facts": 2,
+            "supported_facts": 2,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "What information should be included when reporting a technical problem to IT?",
+            "required_facts": 2,
+            "supported_facts": 2,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+            "required_facts": 3,
+            "supported_facts": 3,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "What factors determine whether an employee can work remotely?",
+            "required_facts": 4,
+            "supported_facts": 4,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "How should employees respond to a suspected phishing email?",
+            "required_facts": 4,
+            "supported_facts": 4,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "What activities should a new employee complete during their first week?",
+            "required_facts": 4,
+            "supported_facts": 4,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        },
+        {
+            "question": "Who owns the handbook, and how frequently is it reviewed?",
+            "required_facts": 2,
+            "supported_facts": 2,
+            "unsupported_facts": 0,
+            "fact_coverage": 1.0
+        }
+    ],
+    "limitations": [
+        "Fact support labels were manually reviewed.",
+        "The evaluation uses a small held-out dataset.",
+        "The benchmark uses one fictional employee handbook.",
+        "These results do not establish production-level reliability.",
+        "Fact coverage measures support for predefined facts, not every possible claim."
+    ]
+}

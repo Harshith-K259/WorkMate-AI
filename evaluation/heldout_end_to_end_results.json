@@ -1,0 +1,203 @@
+{
+    "evaluation_type": "held_out_end_to_end",
+    "timestamp": "2026-12-07T22:14:10.798333",
+    "total_questions": 15,
+    "successfully_evaluated": 15,
+    "llm_errors": 0,
+    "metrics": {
+        "true_accepts": 10,
+        "true_rejections": 5,
+        "false_accepts": 0,
+        "false_rejections": 0,
+        "accuracy": 1.0,
+        "answerable_recall": 1.0,
+        "unanswerable_rejection_rate": 1.0,
+        "false_acceptance_rate": 0.0,
+        "false_rejection_rate": 0.0
+    },
+    "results": [
+        {
+            "question": "What should someone do if their job requires a schedule different from the standard one?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "The employee should coordinate with their manager to determine or arrange a schedule that differs from the standard Monday�Friday, 9:30 AM�6:00 PM workday.",
+            "reason": "Page 1 of the handbook states: 'Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM. Employees should coordinate with their manager if their role requires a different schedule.' This directly addresses the situation where an employee's job requires a schedule different from the standard one.",
+            "source_pages": [
+                1,
+                2
+            ]
+        },
+        {
+            "question": "Through which system should staff record their daily attendance?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "Staff should record their daily attendance using the company's approved attendance system.",
+            "reason": "Page 1 of the handbook explicitly states: 'Attendance and Communication Employees are expected to record attendance using the company's approved attendance system.' This directly answers the question about the system for recording daily attendance.",
+            "source_pages": [
+                1,
+                2
+            ]
+        },
+        {
+            "question": "How early should planned casual leave be requested?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "According to the handbook, employees should request planned casual leave at least two working days in advance whenever possible.",
+            "reason": "The handbook explicitly states on Page 2: \"Employees should request planned casual leave at least two working days in advance whenever possible.\" This directly answers the question with a clear timing guideline.",
+            "source_pages": [
+                1,
+                2
+            ]
+        },
+        {
+            "question": "What should an employee do before booking non-refundable travel when planning time off?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "Submit a request through the leave portal and wait for approval before making any non-refundable travel arrangements.",
+            "reason": "The handbook explicitly states on Page 1: \"For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements.\" This directly answers the question.",
+            "source_pages": [
+                1,
+                2
+            ]
+        },
+        {
+            "question": "What information should be included when reporting a technical problem to IT?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "According to the handbook (Page 1), when reporting a technical problem to IT (for laptop, network, or account issues), include a short description of the issue and any relevant error message.",
+            "reason": "The handbook explicitly states on Page 1 what information to include when reporting technical problems to IT.",
+            "source_pages": [
+                1,
+                2,
+                3
+            ]
+        },
+        {
+            "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "Monthly payroll is processed on the last working day of each month, and any payslip discrepancy should be reported to People Operations within five working days.",
+            "reason": "The handbook explicitly states that payroll is normally processed on the last working day of each month and that employees should report payslip discrepancies to People Operations within five working days (Page 2).",
+            "source_pages": [
+                1,
+                2
+            ]
+        },
+        {
+            "question": "What factors determine whether an employee can work remotely?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "According to the handbook (Page 2), remote work may be permitted with manager approval, depending on: the employee's role, project needs, and information-security requirements.",
+            "reason": "The handbook explicitly states on Page 2: 'Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements.' This directly identifies the factors that determine remote work eligibility.",
+            "source_pages": [
+                1,
+                2
+            ]
+        },
+        {
+            "question": "How should employees respond to a suspected phishing email?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "Employees should report suspected phishing emails to the IT Help Desk immediately. They should not attempt to investigate by deleting messages or altering files, should preserve relevant information, and follow the incident response instructions provided by the security team. (Page 3)",
+            "reason": "The handbook explicitly states on page 3 that employees should report suspected phishing emails to the IT Help Desk immediately, not attempt to investigate by deleting messages or altering files, preserve relevant information, and follow incident response instructions from the security team.",
+            "source_pages": [
+                1,
+                3
+            ]
+        },
+        {
+            "question": "What activities should a new employee complete during their first week?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "During the first week, new employees should complete account setup, review this handbook, meet their manager, and attend the team introduction session.",
+            "reason": "The handbook explicitly states the activities new employees should complete during their first week on page 3.",
+            "source_pages": [
+                2,
+                3
+            ]
+        },
+        {
+            "question": "Who owns the handbook, and how frequently is it reviewed?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "status": "ok",
+            "answer": "The handbook is owned by People Operations and is reviewed annually.",
+            "reason": "The handbook explicitly states that the Document owner is People Operations and the Review cycle is annually (Page 3).",
+            "source_pages": [
+                1,
+                3
+            ]
+        },
+        {
+            "question": "How many days of paid parental leave are provided?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "status": "ok",
+            "answer": "The handbook does not explicitly specify this. The excerpts provided only describe casual leave (12 days per year), sick leave (10 days per year), holidays, remote work, and other benefits. Paid parental leave is not mentioned, so the number of days cannot be confirmed from the supplied text.",
+            "reason": "The provided handbook excerpts detail casual leave (12 days per calendar year), sick leave (10 days per calendar year), holidays, remote work, payslip procedures, and general benefits information. There is no mention of parental leave, paid parental leave, maternity leave, paternity leave, or any related policy. Therefore, the requested fact is not explicitly supported.",
+            "source_pages": [
+                2
+            ]
+        },
+        {
+            "question": "What is the company's overtime payment rate?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "status": "ok",
+            "answer": "The handbook does not explicitly specify this. The provided excerpt contains no statement about the company's overtime payment rate; it only mentions payslip review, discrepancy reporting, and benefit-related information (insurance, reimbursements, other benefits). No source page supports the overtime payment rate.",
+            "reason": "The supplied handbook excerpt (Page 2) only discusses payslip review, reporting discrepancies to People Operations within five working days, and information about insurance, reimbursements, and other benefits maintained in the employee portal. It contains no information about overtime payment rates or any compensation-related rates.",
+            "source_pages": [
+                2
+            ]
+        },
+        {
+            "question": "How long is the employee probation period?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "status": "ok",
+            "answer": "The handbook does not explicitly specify this. The provided excerpts do not contain any information about an employee probation period. Topics such as leave entitlements, payroll schedules, and remote work policies are documented, but probation period details are unconfirmed and absent from the supplied handbook excerpts.",
+            "reason": "The handbook excerpts provided (Page 2) do not mention or describe an employee probation period. The content covers sick leave, holiday calendars, remote work guidelines, payroll processing, and casual/sick leave policies, but probationary period information is not present.",
+            "source_pages": [
+                2
+            ]
+        },
+        {
+            "question": "What is the minimum resignation notice period?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "status": "ok",
+            "answer": "The handbook does not explicitly specify this. The supplied excerpts only address leave policies, holidays, remote work, and payroll; they contain no information about resignation notice periods.",
+            "reason": "The provided handbook excerpts cover leave policies (casual and sick leave), holidays, remote work, and payroll processing. They do not contain any information about resignation, termination, or notice periods. Therefore, the minimum resignation notice period is not explicitly supported in the supplied text.",
+            "source_pages": [
+                2
+            ]
+        },
+        {
+            "question": "Which health insurance provider covers employees?",
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "status": "ok",
+            "answer": "The handbook does not explicitly specify this. The handbook does not explicitly specify which health insurance provider covers employees. Page 2 mentions that details about insurance are maintained in the employee portal and may change when the company updates its benefits program, but no specific provider is named.",
+            "reason": "The handbook excerpts do not explicitly name a specific health insurance provider. Page 2 states that 'Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program,' but it does not identify which provider covers employees.",
+            "source_pages": [
+                1,
+                2
+            ]
+        }
+    ],
+    "limitations": [
+        "Evaluation uses one fictional sample employee handbook.",
+        "Only 15 held-out questions are tested.",
+        "LLM responses may vary between runs.",
+        "Results depend on the OpenRouter model available during evaluation."
+    ]
+}

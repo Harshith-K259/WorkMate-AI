@@ -1,0 +1,705 @@
+{
+    "evaluation_type": "held-out question-level retrieval evaluation",
+    "dataset": {
+        "total_questions": 15,
+        "answerable_questions": 10,
+        "unanswerable_questions": 5,
+        "document_chunks": 12
+    },
+    "configuration": {
+        "embedding_model": "all-MiniLM-L6-v2",
+        "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+        "bm25_top_k": 5,
+        "semantic_top_k": 5,
+        "final_top_k": 3,
+        "cross_encoder_candidate_k": 5,
+        "rrf_constant": 60,
+        "distance_threshold": 1.5
+    },
+    "ranking_metrics": {
+        "averaging": "macro average across answerable questions",
+        "relevance": "binary chunk-level relevance",
+        "results": {
+            "Semantic-only": {
+                "precision_at_3": 0.36666666666666664,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.9,
+                "ndcg_at_3": 0.9261859507142916
+            },
+            "BM25-only": {
+                "precision_at_3": 0.3333333333333333,
+                "recall_at_3": 0.9,
+                "mrr_at_3": 0.9,
+                "ndcg_at_3": 0.9
+            },
+            "Hybrid RRF": {
+                "precision_at_3": 0.36666666666666664,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.9333333333333333,
+                "ndcg_at_3": 0.95
+            },
+            "Hybrid + Cross-encoder": {
+                "precision_at_3": 0.36666666666666664,
+                "recall_at_3": 1.0,
+                "mrr_at_3": 0.95,
+                "ndcg_at_3": 0.9630929753571458
+            }
+        },
+        "average_candidate_recall_at_5": 1.0
+    },
+    "answerability_metrics": {
+        "total_questions": 15,
+        "true_accepts": 10,
+        "true_rejections": 0,
+        "false_accepts": 5,
+        "false_rejections": 0,
+        "accuracy": 0.6666666666666666,
+        "answerable_recall": 1.0,
+        "unanswerable_rejection_rate": 0.0,
+        "false_acceptance_rate": 1.0,
+        "false_rejection_rate": 0.0
+    },
+    "decision_details": [
+        {
+            "question": "What should someone do if their job requires a schedule different from the standard one?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 1.0150725841522217,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "Through which system should staff record their daily attendance?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.826897144317627,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "How early should planned casual leave be requested?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.7150328755378723,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "What should an employee do before booking non-refundable travel when planning time off?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.8529301881790161,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "What information should be included when reporting a technical problem to IT?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 1.1354773044586182,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.6336822509765625,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "What factors determine whether an employee can work remotely?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.8555777072906494,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "How should employees respond to a suspected phishing email?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.9638065099716187,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "What activities should a new employee complete during their first week?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.8302030563354492,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "Who owns the handbook, and how frequently is it reviewed?",
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "best_semantic_distance": 1.0240787267684937,
+            "outcome": "TRUE ACCEPT"
+        },
+        {
+            "question": "How many days of paid parental leave are provided?",
+            "expected_answerable": false,
+            "predicted_answerable": true,
+            "best_semantic_distance": 0.9928387403488159,
+            "outcome": "FALSE ACCEPT"
+        },
+        {
+            "question": "What is the company's overtime payment rate?",
+            "expected_answerable": false,
+            "predicted_answerable": true,
+            "best_semantic_distance": 1.4875857830047607,
+            "outcome": "FALSE ACCEPT"
+        },
+        {
+            "question": "How long is the employee probation period?",
+            "expected_answerable": false,
+            "predicted_answerable": true,
+            "best_semantic_distance": 1.164008378982544,
+            "outcome": "FALSE ACCEPT"
+        },
+        {
+            "question": "What is the minimum resignation notice period?",
+            "expected_answerable": false,
+            "predicted_answerable": true,
+            "best_semantic_distance": 1.078201413154602,
+            "outcome": "FALSE ACCEPT"
+        },
+        {
+            "question": "Which health insurance provider covers employees?",
+            "expected_answerable": false,
+            "predicted_answerable": true,
+            "best_semantic_distance": 1.333699345588684,
+            "outcome": "FALSE ACCEPT"
+        }
+    ],
+    "ranking_details": [
+        {
+            "question": "What should someone do if their job requires a schedule different from the standard one?",
+            "relevant_chunk_ids": [
+                "chunk_2"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_2",
+                        "chunk_7",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_2",
+                        "chunk_6",
+                        "chunk_4"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_2",
+                        "chunk_6",
+                        "chunk_7"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_2",
+                        "chunk_7",
+                        "chunk_6"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "Through which system should staff record their daily attendance?",
+            "relevant_chunk_ids": [
+                "chunk_2",
+                "chunk_3"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_2",
+                        "chunk_7"
+                    ],
+                    "precision_at_3": 0.6666666666666666,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_2",
+                        "chunk_11"
+                    ],
+                    "precision_at_3": 0.6666666666666666,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_2",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.6666666666666666,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_2",
+                        "chunk_11"
+                    ],
+                    "precision_at_3": 0.6666666666666666,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "How early should planned casual leave be requested?",
+            "relevant_chunk_ids": [
+                "chunk_5"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_5",
+                        "chunk_2",
+                        "chunk_6"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_5",
+                        "chunk_3",
+                        "chunk_6"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_5",
+                        "chunk_3",
+                        "chunk_6"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_5",
+                        "chunk_3",
+                        "chunk_2"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "What should an employee do before booking non-refundable travel when planning time off?",
+            "relevant_chunk_ids": [
+                "chunk_3"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_6",
+                        "chunk_7"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_8",
+                        "chunk_9"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_8",
+                        "chunk_6"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_3",
+                        "chunk_8",
+                        "chunk_5"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "What information should be included when reporting a technical problem to IT?",
+            "relevant_chunk_ids": [
+                "chunk_4"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_10",
+                        "chunk_4",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 0.5,
+                    "ndcg_at_3": 0.6309297535714575
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_9",
+                        "chunk_8",
+                        "chunk_11"
+                    ],
+                    "precision_at_3": 0.0,
+                    "recall_at_3": 0.0,
+                    "mrr_at_3": 0.0,
+                    "ndcg_at_3": 0.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_8",
+                        "chunk_10",
+                        "chunk_4"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 0.3333333333333333,
+                    "ndcg_at_3": 0.5
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_10",
+                        "chunk_4",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 0.5,
+                    "ndcg_at_3": 0.6309297535714575
+                }
+            }
+        },
+        {
+            "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+            "relevant_chunk_ids": [
+                "chunk_7"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_8",
+                        "chunk_7",
+                        "chunk_4"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 0.5,
+                    "ndcg_at_3": 0.6309297535714575
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_7",
+                        "chunk_8",
+                        "chunk_9"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_7",
+                        "chunk_8",
+                        "chunk_4"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_7",
+                        "chunk_8",
+                        "chunk_3"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "What factors determine whether an employee can work remotely?",
+            "relevant_chunk_ids": [
+                "chunk_7"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_7",
+                        "chunk_9",
+                        "chunk_1"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_7",
+                        "chunk_6",
+                        "chunk_11"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_7",
+                        "chunk_6",
+                        "chunk_1"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_7",
+                        "chunk_6",
+                        "chunk_9"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "How should employees respond to a suspected phishing email?",
+            "relevant_chunk_ids": [
+                "chunk_10"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_10",
+                        "chunk_4",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_10",
+                        "chunk_11",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_10",
+                        "chunk_4"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_10",
+                        "chunk_4"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "What activities should a new employee complete during their first week?",
+            "relevant_chunk_ids": [
+                "chunk_11"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_11",
+                        "chunk_2",
+                        "chunk_7"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_11",
+                        "chunk_12",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_11",
+                        "chunk_7",
+                        "chunk_8"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_11",
+                        "chunk_12",
+                        "chunk_2"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        },
+        {
+            "question": "Who owns the handbook, and how frequently is it reviewed?",
+            "relevant_chunk_ids": [
+                "chunk_12"
+            ],
+            "candidate_recall_at_5": 1.0,
+            "methods": {
+                "Semantic-only": {
+                    "top_3": [
+                        "chunk_12",
+                        "chunk_1",
+                        "chunk_11"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "BM25-only": {
+                    "top_3": [
+                        "chunk_12",
+                        "chunk_1",
+                        "chunk_9"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid RRF": {
+                    "top_3": [
+                        "chunk_12",
+                        "chunk_1"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                },
+                "Hybrid + Cross-encoder": {
+                    "top_3": [
+                        "chunk_12",
+                        "chunk_1"
+                    ],
+                    "precision_at_3": 0.3333333333333333,
+                    "recall_at_3": 1.0,
+                    "mrr_at_3": 1.0,
+                    "ndcg_at_3": 1.0
+                }
+            }
+        }
+    ],
+    "limitations": [
+        "The held-out questions use the same sample handbook documents.",
+        "The dataset contains only 15 questions.",
+        "The distance threshold measures retrieval acceptance, not LLM evidence verification.",
+        "Cross-encoder ranking does not change the chatbot's answerability decision.",
+        "The cross-encoder evaluates only the top five filtered hybrid candidates."
+    ]
+}

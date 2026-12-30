@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What are the company's working hours?",
+    "answerable": true,
+    "expected_facts": ["Monday to Friday", "9:30 AM", "6:00 PM"],
+    "expected_pages": [1]
+  },
+  {
+    "question": "How many sick leave days are provided annually?",
+    "answerable": true,
+    "expected_facts": ["10 sick leave days per year"],
+    "expected_pages": [2]
+  },
+  {
+    "question": "How many casual leave days are provided annually?",
+    "answerable": true,
+    "expected_facts": ["12 casual leave days per year"],
+    "expected_pages": [2]
+  },
+  {
+    "question": "Who should I contact for payroll questions?",
+    "answerable": true,
+    "expected_facts": ["People Operations", "people-ops@example.test"],
+    "expected_pages": [1]
+  },
+  {
+    "question": "What should I do if my laptop stops working?",
+    "answerable": true,
+    "expected_facts": ["Create a ticket with the IT Help Desk"],
+    "expected_pages": [1]
+  },
+  {
+    "question": "Are new employees assigned a mentor?",
+    "answerable": true,
+    "expected_facts": ["assigned mentor"],
+    "expected_pages": [3]
+  },
+  {
+    "question": "How many employees work at the company?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_pages": []
+  },
+  {
+    "question": "What is the company's annual revenue?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_pages": []
+  },
+  {
+    "question": "Can employees take sick leave on consecutive days?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_pages": [2]
+  },
+  {
+    "question": "What is the CEO's name?",
+    "answerable": false,
+    "expected_facts": [],
+    "expected_pages": []
+  }
+]

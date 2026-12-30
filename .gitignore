@@ -1,0 +1,83 @@
+.env
+.venv/
+__pycache__/
+data/chroma_db/
+
+# V6 semantic benchmark results
+tests/results/
+# Python testing and cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local databases and generated vector storage
+data/*.db
+data/*.sqlite
+data/chroma_db/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local backups
+*.bak
+*.before_*.bak
+
+# Environment variants
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local editor configuration
+.vscode/
+
+# Generated embedding files
+data/processed/*.npy
+
+# Experimental generated data
+data/processed/*experiment*.json
+
+# Local evaluation logs
+evaluation_run_log.txt
+
+# Local recovery and debugging artifacts
+/recovery/
+/fix_practice_evaluator.py
+/fix_v6_quote_diagnostics.py
+/test_evaluator_v3.py
+/test_generate_v6.py
+/test_retry_behavior.py
+/test_v6_negative_submission.py
+/test_v6_quote_diagnostics.py
+/test_v6_scoring.py
+/test_v6_submission.py
+/update_v6_self_correction.py
+src/learning/practice_evaluator_before_*.py
+src/llm/chat_with_handbook_backup.py
+src/llm/chat_with_handbook_pre_*.py
+
+# Historical backup files
+*.backup
+*.v6_backup
+
+# Backup datasets and benchmark copies
+*_backup.*
+
+# Standalone API diagnostic scripts
+src/llm/test_openrouter.py
+src/learning/test_openrouter_response.py

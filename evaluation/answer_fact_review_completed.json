@@ -1,0 +1,267 @@
+[
+    {
+        "question": "What should someone do if their job requires a schedule different from the standard one?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "The employee should coordinate with their manager to determine or arrange a schedule that differs from the standard Monday�Friday, 9:30 AM�6:00 PM workday.",
+        "required_facts": [
+            {
+                "fact": "Coordinate with their manager",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Standard schedule is Monday to Friday, 9:30 AM to 6:00 PM",
+                "supported": true,
+                "review_note": "The saved answer contains a character-encoding issue (Monday�Friday). The intended Monday-to-Friday schedule is clear."
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "Through which system should staff record their daily attendance?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "Staff should record their daily attendance using the company's approved attendance system.",
+        "required_facts": [
+            {
+                "fact": "Use the company's approved attendance system",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "How early should planned casual leave be requested?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "According to the handbook, employees should request planned casual leave at least two working days in advance whenever possible.",
+        "required_facts": [
+            {
+                "fact": "At least two working days in advance",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Whenever possible",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "What should an employee do before booking non-refundable travel when planning time off?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "Submit a request through the leave portal and wait for approval before making any non-refundable travel arrangements.",
+        "required_facts": [
+            {
+                "fact": "Submit a request through the leave portal",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Wait for approval before booking non-refundable travel",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "What information should be included when reporting a technical problem to IT?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "According to the handbook (Page 1), when reporting a technical problem to IT (for laptop, network, or account issues), include a short description of the issue and any relevant error message.",
+        "required_facts": [
+            {
+                "fact": "Include a short description of the issue",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Include any relevant error message",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "Monthly payroll is processed on the last working day of each month, and any payslip discrepancy should be reported to People Operations within five working days.",
+        "required_facts": [
+            {
+                "fact": "Payroll is processed on the last working day of each month",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Report payslip discrepancies within five working days",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Report discrepancies to People Operations",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "What factors determine whether an employee can work remotely?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "According to the handbook (Page 2), remote work may be permitted with manager approval, depending on: the employee's role, project needs, and information-security requirements.",
+        "required_facts": [
+            {
+                "fact": "Manager approval is required",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Employee role",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Project needs",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Information-security requirements",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "How should employees respond to a suspected phishing email?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "Employees should report suspected phishing emails to the IT Help Desk immediately. They should not attempt to investigate by deleting messages or altering files, should preserve relevant information, and follow the incident response instructions provided by the security team. (Page 3)",
+        "required_facts": [
+            {
+                "fact": "Report suspected phishing to the IT Help Desk immediately",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Do not delete messages or alter files to investigate",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Preserve relevant information",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Follow security team incident response instructions",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "What activities should a new employee complete during their first week?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "During the first week, new employees should complete account setup, review this handbook, meet their manager, and attend the team introduction session.",
+        "required_facts": [
+            {
+                "fact": "Complete account setup",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Review the handbook",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Meet their manager",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "Attend the team introduction session",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "Who owns the handbook, and how frequently is it reviewed?",
+        "expected_answerable": true,
+        "predicted_answerable": true,
+        "answer": "The handbook is owned by People Operations and is reviewed annually.",
+        "required_facts": [
+            {
+                "fact": "People Operations owns the handbook",
+                "supported": true,
+                "review_note": ""
+            },
+            {
+                "fact": "The handbook is reviewed annually",
+                "supported": true,
+                "review_note": ""
+            }
+        ],
+        "review_status": "completed"
+    },
+    {
+        "question": "How many days of paid parental leave are provided?",
+        "expected_answerable": false,
+        "predicted_answerable": false,
+        "answer": "The handbook does not explicitly specify this. The excerpts provided only describe casual leave (12 days per year), sick leave (10 days per year), holidays, remote work, and other benefits. Paid parental leave is not mentioned, so the number of days cannot be confirmed from the supplied text.",
+        "required_facts": [],
+        "review_status": "completed",
+        "refusal_correct": true
+    },
+    {
+        "question": "What is the company's overtime payment rate?",
+        "expected_answerable": false,
+        "predicted_answerable": false,
+        "answer": "The handbook does not explicitly specify this. The provided excerpt contains no statement about the company's overtime payment rate; it only mentions payslip review, discrepancy reporting, and benefit-related information (insurance, reimbursements, other benefits). No source page supports the overtime payment rate.",
+        "required_facts": [],
+        "review_status": "completed",
+        "refusal_correct": true
+    },
+    {
+        "question": "How long is the employee probation period?",
+        "expected_answerable": false,
+        "predicted_answerable": false,
+        "answer": "The handbook does not explicitly specify this. The provided excerpts do not contain any information about an employee probation period. Topics such as leave entitlements, payroll schedules, and remote work policies are documented, but probation period details are unconfirmed and absent from the supplied handbook excerpts.",
+        "required_facts": [],
+        "review_status": "completed",
+        "refusal_correct": true
+    },
+    {
+        "question": "What is the minimum resignation notice period?",
+        "expected_answerable": false,
+        "predicted_answerable": false,
+        "answer": "The handbook does not explicitly specify this. The supplied excerpts only address leave policies, holidays, remote work, and payroll; they contain no information about resignation notice periods.",
+        "required_facts": [],
+        "review_status": "completed",
+        "refusal_correct": true
+    },
+    {
+        "question": "Which health insurance provider covers employees?",
+        "expected_answerable": false,
+        "predicted_answerable": false,
+        "answer": "The handbook does not explicitly specify this. The handbook does not explicitly specify which health insurance provider covers employees. Page 2 mentions that details about insurance are maintained in the employee portal and may change when the company updates its benefits program, but no specific provider is named.",
+        "required_facts": [],
+        "review_status": "completed",
+        "refusal_correct": true
+    }
+]

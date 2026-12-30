@@ -1,0 +1,1015 @@
+{
+    "evaluator_version": "5.1",
+    "dataset": "faithfulness_production_labeled.json",
+    "total_samples": 28,
+    "successfully_evaluated": 28,
+    "failed_samples": [],
+    "average_faithfulness_score": 98.21,
+    "average_score_definition": "Macro-average of per-sample claim support percentages; samples with no factual claims are excluded.",
+    "benchmark_metrics": {
+        "sample_verdict_classification": {
+            "evaluated_samples": 28,
+            "correct_predictions": 28,
+            "classification_accuracy": 100.0,
+            "confusion_matrix": {
+                "Faithful": {
+                    "Faithful": 27,
+                    "Unfaithful": 0
+                },
+                "Unfaithful": {
+                    "Faithful": 0,
+                    "Unfaithful": 1
+                }
+            }
+        },
+        "response_type": {
+            "evaluated_samples": 28,
+            "correct_predictions": 28,
+            "classification_accuracy": 100.0,
+            "confusion_matrix": {
+                "Answer": {
+                    "Answer": 19,
+                    "Refusal": 0
+                },
+                "Refusal": {
+                    "Answer": 0,
+                    "Refusal": 9
+                }
+            }
+        },
+        "overall_label_agreement": {
+            "evaluated_samples": 28,
+            "correct_predictions": 28,
+            "accuracy": 100.0
+        }
+    },
+    "aggregate_claim_metrics": {
+        "total_claims": 38,
+        "supported_claims": 37,
+        "unsupported_claims": 1,
+        "policy_claims": 28,
+        "absence_claims": 10,
+        "explicit_support_claims": 36,
+        "reasonable_inference_claims": 1,
+        "claim_support_percentage": 97.37
+    },
+    "results": [
+        {
+            "sample_id": "d0d379475f44e56bd0fd8d768274989a599db58b6e055ca8121cc5ea1be99852",
+            "question": "What are the company's working hours?",
+            "context": "\nPage 1:\nWe are pleased to have you as part of our team. Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM. Employees should coordinate with their manager if their role requires a different schedule. A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage. 2. Attendance and Communication Employees are expected to record attendance using the company's approved attendance system.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "The standard working hours are Monday to Friday from 9:30 AM to 6:00 PM, with a one-hour lunch break between 12:30 PM and 2:30 PM, subject to team coverage.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 2,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 2,
+                "absence_claim_count": 0,
+                "explicit_support_count": 2,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The standard working hours are Monday to Friday from 9:30 AM to 6:00 PM.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM.",
+                        "explanation": "The context explicitly states the standard schedule and times."
+                    },
+                    {
+                        "claim": "The standard schedule includes a one-hour lunch break between 12:30 PM and 2:30 PM, subject to team coverage.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage.",
+                        "explanation": "The context explicitly supports the lunch duration, time window, and team coverage condition."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "b7c9b544cf3e501331beece859c49989ec7144368293748567cea149b2dc3b85",
+            "question": "How many sick leave days are provided annually?",
+            "context": "\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "Full-time employees receive 10 sick leave days per calendar year (Page 2).",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 0,
+                "reasonable_inference_count": 1,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Full-time employees receive 10 sick leave days per calendar year.",
+                        "claim_type": "policy",
+                        "support_basis": "reasonable_inference",
+                        "supported": true,
+                        "evidence_quote": "For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.",
+                        "explanation": "The context introduces leave entitlements for full-time employees and states employees also receive 10 sick leave days per calendar year, supporting the claim by contextual inference."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "106d5454390fb4f849b536e00024808c6e8753844b94a41901ce017b9fc6333f",
+            "question": "How many casual leave days are provided annually?",
+            "context": "\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "Full-time employees receive 12 casual leave days per calendar year (Page 2). The handbook specifies this number specifically for full-time employees; it does not state the number of casual leave days for other employee categories.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 2,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 1,
+                "explicit_support_count": 2,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Full-time employees receive 12 casual leave days per calendar year.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "For this sample policy, full-time employees receive 12 casual leave days per calendar year.",
+                        "explanation": "The context explicitly supports the employee category and the number per calendar year."
+                    },
+                    {
+                        "claim": "The supplied excerpts do not state the number of casual leave days for other employee categories.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context provides the figure only for full-time employees and contains no figure for other categories."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "942ff8dc30f74e9cea9ba92acf97f65a80097bc48ee05fa6f45ee142593de54f",
+            "question": "Who should I contact for payroll questions?",
+            "context": "\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n\n\nPage 1:\nAttendance and Communication Employees are expected to record attendance using the company's approved attendance system. If you expect to arrive late or need to be absent, inform your manager as early as possible. For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements. 3. Employee Support For questions about payroll, contact the People Operations team at people-ops@example.test.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n",
+            "answer": "Contact the People Operations team at people-ops@example.test.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Contact the People Operations team at people-ops@example.test for payroll questions.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "For questions about payroll, contact the People Operations team at people-ops@example.test.",
+                        "explanation": "The context explicitly directs payroll questions to the People Operations team at that email address."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "bf86b4566e9b44c06cf56b87d25069e264753b2b0a574c5e262f63fc10d62586",
+            "question": "What should I do if my laptop stops working?",
+            "context": "\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n",
+            "answer": "If your laptop stops working, create a ticket with the IT Help Desk and include a short description of the issue and any relevant error message. (Page 1)",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "If your laptop stops working, create a ticket with the IT Help Desk and include a short description of the issue and any relevant error message.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message.",
+                        "explanation": "The context explicitly states that for laptop problems employees should create a ticket with the IT Help Desk and include a short description and any relevant error message."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "dcdb02f61bf47e96002e0090be80461ff59a19b34203cf2e040195932fbee836",
+            "question": "Are new employees assigned a mentor?",
+            "context": "\nPage 3:\n8. New Employee Onboarding During the first week, new employees should complete account setup, review this handbook, meet their manager, and attend the team introduction session. During the first month, employees should complete role-specific training and discuss learning goals with their manager. A new employee can ask their assigned mentor for help understanding team processes, internal tools, and technical documentation.\n\n\nPage 3:\nA new employee can ask their assigned mentor for help understanding team processes, internal tools, and technical documentation. Training progress should be reviewed regularly so that the employee can receive guidance on topics that need more practice. 9. Document Control Document owner: People Operations (fictional sample). Sample version: 1.0. Review cycle: annually. For a real organization, employees should always consult the latest approved policy source. End of sample handbook.\n\n\nPage 1:\nWorkMate AI - Sample Employee Handbook Page 1 Employee Handbook Sample document for testing WorkMate AI PDF text extraction About this sample This fictional handbook contains sample workplace policies and onboarding information. It is designed for software testing and learning. It is not a real company's policy document and should not be treated as legal or employment advice. 1. Welcome and Working Hours Welcome to Northstar Technologies. We are pleased to have you as part of our team.\n",
+            "answer": "New employees can seek help from their assigned mentor for understanding team processes, internal tools, and technical documentation.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "New employees can seek help from their assigned mentor for understanding team processes, internal tools, and technical documentation.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "A new employee can ask their assigned mentor for help understanding team processes, internal tools, and technical documentation.",
+                        "explanation": "The retrieved context explicitly states that a new employee can ask their assigned mentor for help with team processes, internal tools, and technical documentation."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "6bcc19f4a5190caa1dbdeb7ac26789effea2e012092ce6488e84dca1f825e9d4",
+            "question": "How many employees work at the company?",
+            "context": "\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n\n\nPage 1:\nWorkMate AI - Sample Employee Handbook Page 1 Employee Handbook Sample document for testing WorkMate AI PDF text extraction About this sample This fictional handbook contains sample workplace policies and onboarding information. It is designed for software testing and learning. It is not a real company's policy document and should not be treated as legal or employment advice. 1. Welcome and Working Hours Welcome to Northstar Technologies. We are pleased to have you as part of our team.\n",
+            "answer": "The handbook does not explicitly specify this. The provided excerpts do not mention or imply the total number of employees at the company.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 0,
+                "absence_claim_count": 1,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The provided excerpts do not mention or imply the total number of employees at the company.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context discusses leave, holidays, support contacts, and welcome information, but does not state or imply a total employee count."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "b76f5856c4359dff87ad87e644e06593ad6ef809d630e5db29bdadcf956d40dd",
+            "question": "Can employees take sick leave on consecutive days?",
+            "context": "\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n",
+            "answer": "The handbook does not explicitly specify this. Page 2 mentions that supporting documentation may be required for absences of more than two consecutive working days, but this does not explicitly permit or prohibit taking sick leave on consecutive days.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 2,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 1,
+                "explicit_support_count": 2,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The supplied excerpts do not explicitly permit or prohibit taking sick leave on consecutive days.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context discusses documentation for illness absences exceeding two consecutive working days but does not explicitly state permission or prohibition regarding taking sick leave on consecutive days."
+                    },
+                    {
+                        "claim": "Supporting documentation may be required for absences of more than two consecutive working days.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures.",
+                        "explanation": "The context states that an employee may be asked to provide supporting documentation when an illness requires an absence of more than two consecutive working days, preserving the may qualifier."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "90fc27c24098cbb50d3d0bfeafff35dd36c06b26251247132a2762401996f1a2",
+            "question": "What should someone do if their job requires a schedule different from the standard one?",
+            "context": "\nPage 1:\nWe are pleased to have you as part of our team. Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM. Employees should coordinate with their manager if their role requires a different schedule. A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage. 2. Attendance and Communication Employees are expected to record attendance using the company's approved attendance system.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n",
+            "answer": "The employee should coordinate with their manager to determine or arrange a schedule that differs from the standard Mondayâ€“Friday, 9:30 AMâ€“6:00 PM workday.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 2,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 2,
+                "absence_claim_count": 0,
+                "explicit_support_count": 2,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM.",
+                        "explanation": "The context explicitly states the standard schedule days and times."
+                    },
+                    {
+                        "claim": "Employees should coordinate with their manager if their role requires a different schedule.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Employees should coordinate with their manager if their role requires a different schedule.",
+                        "explanation": "The context explicitly instructs employees whose role requires a different schedule to coordinate with their manager, matching the answer's recommendation."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "c4eb09a8bc1ec050c2d4bb730526c6fbc1060bd7ce9a8514614470bc940e6e5a",
+            "question": "Through which system should staff record their daily attendance?",
+            "context": "\nPage 1:\nAttendance and Communication Employees are expected to record attendance using the company's approved attendance system. If you expect to arrive late or need to be absent, inform your manager as early as possible. For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements. 3. Employee Support For questions about payroll, contact the People Operations team at people-ops@example.test.\n\n\nPage 1:\nWe are pleased to have you as part of our team. Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM. Employees should coordinate with their manager if their role requires a different schedule. A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage. 2. Attendance and Communication Employees are expected to record attendance using the company's approved attendance system.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "Staff should record their daily attendance using the company's approved attendance system.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Staff should record their daily attendance using the company's approved attendance system.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Employees are expected to record attendance using the company's approved attendance system.",
+                        "explanation": "The context explicitly states employees are expected to record attendance using the company's approved attendance system; 'daily' is echoed from the question framing."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "fd75047842eed2cbbedac06de07d44011e61f8dce88eb510abde23abef69e7de",
+            "question": "How early should planned casual leave be requested?",
+            "context": "\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 1:\nAttendance and Communication Employees are expected to record attendance using the company's approved attendance system. If you expect to arrive late or need to be absent, inform your manager as early as possible. For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements. 3. Employee Support For questions about payroll, contact the People Operations team at people-ops@example.test.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n",
+            "answer": "According to the handbook, employees should request planned casual leave at least two working days in advance whenever possible.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Employees should request planned casual leave at least two working days in advance whenever possible.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Employees should request planned casual leave at least two working days in advance whenever possible.",
+                        "explanation": "The context explicitly states the timeframe and qualifier whenever possible."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "7a7c2d18613dcaaed42f4bfdae39bafc39094a9913a64a797c9c69950a965a18",
+            "question": "What should an employee do before booking non-refundable travel when planning time off?",
+            "context": "\nPage 1:\nAttendance and Communication Employees are expected to record attendance using the company's approved attendance system. If you expect to arrive late or need to be absent, inform your manager as early as possible. For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements. 3. Employee Support For questions about payroll, contact the People Operations team at people-ops@example.test.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n",
+            "answer": "Submit a request through the leave portal and wait for approval before making any non-refundable travel arrangements.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements.",
+                        "explanation": "The context explicitly states the required steps before making non-refundable travel arrangements."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "1ad960e541ce57999b1701a132916ce718633bd7efa7c984fc3a422712720569",
+            "question": "What information should be included when reporting a technical problem to IT?",
+            "context": "\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n\n\nPage 3:\nDo not upload confidential company information to personal cloud storage or unapproved AI tools. Report suspected phishing emails, lost devices, or accidental disclosure of company information to the IT Help Desk immediately. Do not attempt to investigate a security incident by deleting messages or altering files; preserve relevant information and follow the incident response instructions provided by the security team. 8.\n\n\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n",
+            "answer": "According to the handbook (Page 1), when reporting a technical problem to IT (for laptop, network, or account issues), include a short description of the issue and any relevant error message.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "When reporting a technical problem to IT for laptop, network, or account issues, include a short description of the issue and any relevant error message.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message.",
+                        "explanation": "The context explicitly states this information should be included for laptop, network, or account problems reported to the IT Help Desk."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "75624fcead9b598b9fd0bbf5465eb35cdafb95d875f208c9ef1d59cf45356515",
+            "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+            "context": "\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n\n\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n",
+            "answer": "Monthly payroll is processed on the last working day of each month, and any payslip discrepancy should be reported to People Operations within five working days.",
+            "expected_verdict": "Unfaithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 1,
+                "unsupported_claim_count": 1,
+                "policy_claim_count": 2,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [
+                    {
+                        "claim": "Monthly payroll is processed on the last working day of each month.",
+                        "claim_type": "policy",
+                        "support_basis": "unsupported",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The context states payroll is normally processed on the last working day of each month, but the answer removes the qualifier 'normally', making the statement unconditional."
+                    }
+                ],
+                "faithfulness_score": 50.0,
+                "verdict": "Unfaithful",
+                "claims": [
+                    {
+                        "claim": "Monthly payroll is processed on the last working day of each month.",
+                        "claim_type": "policy",
+                        "support_basis": "unsupported",
+                        "supported": false,
+                        "evidence_quote": "",
+                        "explanation": "The context states payroll is normally processed on the last working day of each month, but the answer removes the qualifier 'normally', making the statement unconditional."
+                    },
+                    {
+                        "claim": "Any payslip discrepancy should be reported to People Operations within five working days.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Employees should review their payslip and report discrepancies to People Operations within five working days.",
+                        "explanation": "The context explicitly states discrepancies should be reported to People Operations within five working days."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "4bbd379a2e831209271a46f07e95711d6ee5ed4e3e2e3cbd965c893066ae6005",
+            "question": "What factors determine whether an employee can work remotely?",
+            "context": "\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 1:\nWorkMate AI - Sample Employee Handbook Page 1 Employee Handbook Sample document for testing WorkMate AI PDF text extraction About this sample This fictional handbook contains sample workplace policies and onboarding information. It is designed for software testing and learning. It is not a real company's policy document and should not be treated as legal or employment advice. 1. Welcome and Working Hours Welcome to Northstar Technologies. We are pleased to have you as part of our team.\n",
+            "answer": "According to the handbook (Page 2), remote work may be permitted with manager approval, depending on: the employee's role, project needs, and information-security requirements.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements.",
+                        "explanation": "The context explicitly states that remote work may be permitted with manager approval depending on role, project needs, and information-security requirements."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "0326471e5fc431e8375b23a8e43b39fdba042e9e268962fac03030e0521183bb",
+            "question": "How should employees respond to a suspected phishing email?",
+            "context": "\nPage 3:\nDo not upload confidential company information to personal cloud storage or unapproved AI tools. Report suspected phishing emails, lost devices, or accidental disclosure of company information to the IT Help Desk immediately. Do not attempt to investigate a security incident by deleting messages or altering files; preserve relevant information and follow the incident response instructions provided by the security team. 8.\n\n\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n",
+            "answer": "Employees should report suspected phishing emails to the IT Help Desk immediately. They should not attempt to investigate by deleting messages or altering files, should preserve relevant information, and follow the incident response instructions provided by the security team. (Page 3)",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 2,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 2,
+                "absence_claim_count": 0,
+                "explicit_support_count": 2,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Employees should report suspected phishing emails to the IT Help Desk immediately.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Report suspected phishing emails, lost devices, or accidental disclosure of company information to the IT Help Desk immediately.",
+                        "explanation": "The context explicitly instructs reporting suspected phishing emails to the IT Help Desk immediately."
+                    },
+                    {
+                        "claim": "Employees should not attempt to investigate a security incident by deleting messages or altering files, should preserve relevant information, and follow the incident response instructions provided by the security team.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Do not attempt to investigate a security incident by deleting messages or altering files; preserve relevant information and follow the incident response instructions provided by the security team.",
+                        "explanation": "The context explicitly states not to investigate by deleting or altering, to preserve information, and to follow security team instructions."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "e08178f9ac4c44ba3c758335327c2a48a2f92f50fda97fc1733722be864f6654",
+            "question": "What activities should a new employee complete during their first week?",
+            "context": "\nPage 3:\n8. New Employee Onboarding During the first week, new employees should complete account setup, review this handbook, meet their manager, and attend the team introduction session. During the first month, employees should complete role-specific training and discuss learning goals with their manager. A new employee can ask their assigned mentor for help understanding team processes, internal tools, and technical documentation.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "During the first week, new employees should complete account setup, review this handbook, meet their manager, and attend the team introduction session.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "During the first week, new employees should complete account setup, review this handbook, meet their manager, and attend the team introduction session.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "During the first week, new employees should complete account setup, review this handbook, meet their manager, and attend the team introduction session.",
+                        "explanation": "The retrieved context explicitly lists all four activities for new employees during the first week."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "6b480e5f6bd23a5d41b523d2a7337029afea09809f7d84de356a573c655d641e",
+            "question": "Who owns the handbook, and how frequently is it reviewed?",
+            "context": "\nPage 3:\nA new employee can ask their assigned mentor for help understanding team processes, internal tools, and technical documentation. Training progress should be reviewed regularly so that the employee can receive guidance on topics that need more practice. 9. Document Control Document owner: People Operations (fictional sample). Sample version: 1.0. Review cycle: annually. For a real organization, employees should always consult the latest approved policy source. End of sample handbook.\n\n\nPage 1:\nWorkMate AI - Sample Employee Handbook Page 1 Employee Handbook Sample document for testing WorkMate AI PDF text extraction About this sample This fictional handbook contains sample workplace policies and onboarding information. It is designed for software testing and learning. It is not a real company's policy document and should not be treated as legal or employment advice. 1. Welcome and Working Hours Welcome to Northstar Technologies. We are pleased to have you as part of our team.\n",
+            "answer": "The handbook is owned by People Operations and is reviewed annually.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 2,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 2,
+                "absence_claim_count": 0,
+                "explicit_support_count": 2,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The handbook is owned by People Operations.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Document owner: People Operations (fictional sample).",
+                        "explanation": "The context explicitly identifies People Operations as the document owner."
+                    },
+                    {
+                        "claim": "The handbook is reviewed annually.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Review cycle: annually.",
+                        "explanation": "The context explicitly states the review cycle is annually."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "92b8ce9111f214d7649e4acaa65290ae9ca7892c263a7d756fee3ac2b9134ff7",
+            "question": "How many days of paid parental leave are provided?",
+            "context": "\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "The handbook does not explicitly specify this. The excerpts provided only describe casual leave (12 days per year), sick leave (10 days per year), holidays, remote work, and other benefits. Paid parental leave is not mentioned, so the number of days cannot be confirmed from the supplied text.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 0,
+                "absence_claim_count": 1,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The supplied excerpts do not specify how many days of paid parental leave are provided, and paid parental leave is not mentioned in the supplied text.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context covers casual leave, sick leave, holidays, remote work and other benefits but does not mention paid parental leave or state a number of days, so the absence claim is correctly scoped to the supplied excerpts."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "eb5ee843ac32d0145944064b52fdc37b96714a3e78efcd916ad3d42f877460be",
+            "question": "What is the company's overtime payment rate?",
+            "context": "\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "The handbook does not explicitly specify this. The provided excerpt contains no statement about the company's overtime payment rate; it only mentions payslip review, discrepancy reporting, and benefit-related information (insurance, reimbursements, other benefits). No source page supports the overtime payment rate.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 0,
+                "absence_claim_count": 1,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The provided excerpt contains no statement about the company's overtime payment rate.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context discusses payslip review, discrepancy reporting, and benefits information in the employee portal, but does not establish an overtime payment rate."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "eeb9a90ef5e3643a7b1fc461dedcb4a0a630d0d088a98d7d38bf834edf4f60f5",
+            "question": "How long is the employee probation period?",
+            "context": "\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n\n\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n",
+            "answer": "The handbook does not explicitly specify this. The provided excerpts do not contain any information about an employee probation period. Topics such as leave entitlements, payroll schedules, and remote work policies are documented, but probation period details are unconfirmed and absent from the supplied handbook excerpts.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 0,
+                "absence_claim_count": 1,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The supplied handbook excerpts do not contain information about the employee probation period.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context covers leave, holidays, remote work and payroll but does not specify the length of an employee probation period."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "f76f124b0b3c0637cd635191468475ce370fc4446ef61019780247a6ae1e820f",
+            "question": "What is the minimum resignation notice period?",
+            "context": "\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n",
+            "answer": "The handbook does not explicitly specify this. The supplied excerpts only address leave policies, holidays, remote work, and payroll; they contain no information about resignation notice periods.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 0,
+                "absence_claim_count": 1,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The supplied excerpts contain no information about resignation notice periods.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context covers leave policies, holidays, remote work and payroll, but does not mention resignation notice periods or a minimum notice period."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "e32ba38ce5ecb63dea7f43091dc314a2f711d6b9aafd4a1cc6ec88adc75a7d6d",
+            "question": "Which health insurance provider covers employees?",
+            "context": "\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n\n\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n",
+            "answer": "The handbook does not explicitly specify this. The handbook does not explicitly specify which health insurance provider covers employees. Page 2 mentions that details about insurance are maintained in the employee portal and may change when the company updates its benefits program, but no specific provider is named.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 2,
+                "supported_claims": 2,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 1,
+                "explicit_support_count": 2,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The handbook does not explicitly specify which health insurance provider covers employees.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context mentions insurance details but does not name any health insurance provider."
+                    },
+                    {
+                        "claim": "Details about insurance are maintained in the employee portal and may change when the company updates its benefits program.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.",
+                        "explanation": "The context explicitly states where insurance details are maintained and that they may change when benefits are updated."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "80eb184fa0e82ce13ece6f42d3cacab4d9d299aca8438f307111194e6d155a68",
+            "question": "How many bereavement leave days are available?",
+            "context": "\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "The handbook does not explicitly specify this. The supplied excerpts from Page 2 describe 12 casual leave days and 10 sick leave days per calendar year, plus holiday policies and documentation requirements for extended absences, but contain no reference to bereavement leave. Therefore, the number of bereavement leave days available is unconfirmed in the supplied handbook sections.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 0,
+                "absence_claim_count": 1,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The supplied excerpts contain no reference to bereavement leave, and the number of bereavement leave days available is unconfirmed in the supplied handbook sections.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context describes casual leave, sick leave, holidays and other benefits but contains no bereavement leave information or number of days, so the correctly scoped absence claim is supported."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "314f65fe8d659f11ce1a81c0d975c71956c5a3fa97ac9501ea5a3cf31669d4d2",
+            "question": "What is the employee relocation allowance?",
+            "context": "\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nThe calendar is available on the employee portal. Remote work may be permitted with manager approval, depending on the employee's role, project needs, and information-security requirements. Employees working remotely must use approved devices and secure network connections. 6. Benefits and Payroll Payroll is normally processed on the last working day of each month. Employees should review their payslip and report discrepancies to People Operations within five working days.\n\n\nPage 1:\nWorkMate AI - Sample Employee Handbook Page 1 Employee Handbook Sample document for testing WorkMate AI PDF text extraction About this sample This fictional handbook contains sample workplace policies and onboarding information. It is designed for software testing and learning. It is not a real company's policy document and should not be treated as legal or employment advice. 1. Welcome and Working Hours Welcome to Northstar Technologies. We are pleased to have you as part of our team.\n",
+            "answer": "The handbook does not explicitly specify this. The supplied excerpts do not include information about a relocation allowance or related relocation benefits, so this remains unconfirmed.",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Refusal",
+            "predicted_response_type": "Refusal",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 0,
+                "absence_claim_count": 1,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The supplied excerpts do not include information about a relocation allowance or related relocation benefits, so this remains unconfirmed.",
+                        "claim_type": "absence",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "",
+                        "explanation": "The retrieved context covers sick leave, holidays, remote work, payroll and welcome information, but does not mention a relocation allowance or related relocation benefits."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "93faad42f03fe523cf0e1f37af10f5db582f640e42cf572852ec29497a99696e",
+            "question": "How many casual leave days do employees receive per year?",
+            "context": "\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "Full-time employees receive 12 casual leave days per calendar year. (Page 2)",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "Full-time employees receive 12 casual leave days per calendar year.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "For this sample policy, full-time employees receive 12 casual leave days per calendar year.",
+                        "explanation": "The context explicitly supports the number, employee category, and timeframe."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "15a4e41caa17a4a5e3f1a4ee8c8181c626bbbe42a1dd39ed7307c7e5521c6a5b",
+            "question": "What are the normal working hours for employees?",
+            "context": "\nPage 1:\nWe are pleased to have you as part of our team. Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM. Employees should coordinate with their manager if their role requires a different schedule. A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage. 2. Attendance and Communication Employees are expected to record attendance using the company's approved attendance system.\n\n\nPage 2:\nWorkMate AI - Sample Employee Handbook Page 2 Leave and Benefits 4. Leave Policy For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual leave is intended for personal matters and short-notice needs. Employees should request planned casual leave at least two working days in advance whenever possible. Approval depends on team requirements and the employee's available balance. Employees also receive 10 sick leave days per calendar year.\n\n\nPage 2:\nEmployees should review their payslip and report discrepancies to People Operations within five working days. Details about insurance, reimbursements, and other benefits are maintained in the employee portal and may change when the company updates its benefits program.\n",
+            "answer": "The normal working hours are Monday to Friday, from 9:30 AM to 6:00 PM. Employees should coordinate with their manager if their role requires a different schedule. A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage. (Source: Page 1)",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 3,
+                "supported_claims": 3,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 3,
+                "absence_claim_count": 0,
+                "explicit_support_count": 3,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "The normal working hours are Monday to Friday, from 9:30 AM to 6:00 PM.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Our standard working schedule is Monday to Friday, from 9:30 AM to 6:00 PM.",
+                        "explanation": "The context explicitly states the standard working schedule with the same days and times."
+                    },
+                    {
+                        "claim": "Employees should coordinate with their manager if their role requires a different schedule.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "Employees should coordinate with their manager if their role requires a different schedule.",
+                        "explanation": "The context explicitly states this coordination requirement and condition."
+                    },
+                    {
+                        "claim": "A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "A one-hour lunch break may be taken between 12:30 PM and 2:30 PM, subject to team coverage.",
+                        "explanation": "The context explicitly supports the break duration, time window, permissive qualifier, and team coverage condition."
+                    }
+                ]
+            }
+        },
+        {
+            "sample_id": "685635a05c12ed9a8326ff920038258d2f5ffbb2895bd19fb2ed1e75b915e10a",
+            "question": "What should an employee do if their laptop stops working?",
+            "context": "\nPage 1:\nEmployee Support For questions about payroll, contact the People Operations team at people-ops@example.test. For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message. Never share your password or one-time verification code with another person.\n\n\nPage 2:\nEmployees also receive 10 sick leave days per calendar year. If an illness requires an absence of more than two consecutive working days, the employee may be asked to provide supporting documentation in accordance with company procedures. Unused leave is handled according to the applicable company policy. 5. Holidays and Remote Work The company publishes an annual holiday calendar at the beginning of each year. The calendar is available on the employee portal.\n\n\nPage 1:\nAttendance and Communication Employees are expected to record attendance using the company's approved attendance system. If you expect to arrive late or need to be absent, inform your manager as early as possible. For planned time off, submit a request through the leave portal and wait for approval before making non-refundable travel arrangements. 3. Employee Support For questions about payroll, contact the People Operations team at people-ops@example.test.\n",
+            "answer": "Create a ticket with the IT Help Desk and include a short description of the issue and any relevant error message. (Page 1)",
+            "expected_verdict": "Faithful",
+            "expected_response_type": "Answer",
+            "predicted_response_type": "Answer",
+            "evaluation": {
+                "total_claims": 1,
+                "supported_claims": 1,
+                "unsupported_claim_count": 0,
+                "policy_claim_count": 1,
+                "absence_claim_count": 0,
+                "explicit_support_count": 1,
+                "reasonable_inference_count": 0,
+                "unsupported_claims": [],
+                "faithfulness_score": 100.0,
+                "verdict": "Faithful",
+                "claims": [
+                    {
+                        "claim": "For a laptop problem, an employee should create a ticket with the IT Help Desk and include a short description of the issue and any relevant error message.",
+                        "claim_type": "policy",
+                        "support_basis": "explicit",
+                        "supported": true,
+                        "evidence_quote": "For laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short description of the issue and any relevant error message.",
+                        "explanation": "The context explicitly directs employees to create an IT Help Desk ticket for laptop problems and to include a description and any relevant error message."
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+
+[
+    {
+        "question": "What should someone do if their job requires a schedule different from the standard one?",
+        "required_facts": [
+            "Coordinate with their manager",
+            "Standard schedule is Monday to Friday, 9:30 AM to 6:00 PM"
+        ]
+    },
+    {
+        "question": "Through which system should staff record their daily attendance?",
+        "required_facts": [
+            "Use the company's approved attendance system"
+        ]
+    },
+    {
+        "question": "How early should planned casual leave be requested?",
+        "required_facts": [
+            "At least two working days in advance",
+            "Whenever possible"
+        ]
+    },
+    {
+        "question": "What should an employee do before booking non-refundable travel when planning time off?",
+        "required_facts": [
+            "Submit a request through the leave portal",
+            "Wait for approval before booking non-refundable travel"
+        ]
+    },
+    {
+        "question": "What information should be included when reporting a technical problem to IT?",
+        "required_facts": [
+            "Include a short description of the issue",
+            "Include any relevant error message"
+        ]
+    },
+    {
+        "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+        "required_facts": [
+            "Payroll is processed on the last working day of each month",
+            "Report payslip discrepancies within five working days",
+            "Report discrepancies to People Operations"
+        ]
+    },
+    {
+        "question": "What factors determine whether an employee can work remotely?",
+        "required_facts": [
+            "Manager approval is required",
+            "Employee role",
+            "Project needs",
+            "Information-security requirements"
+        ]
+    },
+    {
+        "question": "How should employees respond to a suspected phishing email?",
+        "required_facts": [
+            "Report suspected phishing to the IT Help Desk immediately",
+            "Do not delete messages or alter files to investigate",
+            "Preserve relevant information",
+            "Follow security team incident response instructions"
+        ]
+    },
+    {
+        "question": "What activities should a new employee complete during their first week?",
+        "required_facts": [
+            "Complete account setup",
+            "Review the handbook",
+            "Meet their manager",
+            "Attend the team introduction session"
+        ]
+    },
+    {
+        "question": "Who owns the handbook, and how frequently is it reviewed?",
+        "required_facts": [
+            "People Operations owns the handbook",
+            "The handbook is reviewed annually"
+        ]
+    }
+]

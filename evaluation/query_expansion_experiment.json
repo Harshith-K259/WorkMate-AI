@@ -1,0 +1,896 @@
+{
+    "experiment": "Manual query expansion",
+    "collection": "employee_handbook",
+    "question_count": 15,
+    "answerable_question_count": 10,
+    "summary": {
+        "Original query": {
+            "BM25": {
+                "precision": 0.3333333333333333,
+                "recall": 0.9,
+                "mrr": 0.9,
+                "ndcg": 0.9
+            },
+            "Semantic": {
+                "precision": 0.36666666666666664,
+                "recall": 1.0,
+                "mrr": 0.9,
+                "ndcg": 0.9261859507142916
+            },
+            "Hybrid RRF": {
+                "precision": 0.3333333333333333,
+                "recall": 0.9,
+                "mrr": 0.9,
+                "ndcg": 0.9
+            }
+        },
+        "Expanded query": {
+            "BM25": {
+                "precision": 0.36666666666666664,
+                "recall": 1.0,
+                "mrr": 1.0,
+                "ndcg": 1.0
+            },
+            "Semantic": {
+                "precision": 0.36666666666666664,
+                "recall": 1.0,
+                "mrr": 0.95,
+                "ndcg": 0.9630929753571458
+            },
+            "Hybrid RRF": {
+                "precision": 0.36666666666666664,
+                "recall": 1.0,
+                "mrr": 1.0,
+                "ndcg": 1.0
+            }
+        }
+    },
+    "details": {
+        "Original query": [
+            {
+                "question": "What should someone do if their job requires a schedule different from the standard one?",
+                "search_query": "What should someone do if their job requires a schedule different from the standard one?",
+                "relevant_chunk_ids": [
+                    "chunk_2"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_6",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_7",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_6",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Through which system should staff record their daily attendance?",
+                "search_query": "Through which system should staff record their daily attendance?",
+                "relevant_chunk_ids": [
+                    "chunk_2",
+                    "chunk_3"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_2",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_2",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_2",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "How early should planned casual leave be requested?",
+                "search_query": "How early should planned casual leave be requested?",
+                "relevant_chunk_ids": [
+                    "chunk_5"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_3",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_2",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_3",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What should an employee do before booking non-refundable travel when planning time off?",
+                "search_query": "What should an employee do before booking non-refundable travel when planning time off?",
+                "relevant_chunk_ids": [
+                    "chunk_3"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_8",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_6",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_8",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What information should be included when reporting a technical problem to IT?",
+                "search_query": "What information should be included when reporting a technical problem to IT?",
+                "relevant_chunk_ids": [
+                    "chunk_4"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_9",
+                            "chunk_8",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.0,
+                        "recall_at_3": 0.0,
+                        "mrr_at_3": 0.0,
+                        "ndcg_at_3": 0.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_4",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.5,
+                        "ndcg_at_3": 0.6309297535714575
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_12",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.0,
+                        "recall_at_3": 0.0,
+                        "mrr_at_3": 0.0,
+                        "ndcg_at_3": 0.0
+                    }
+                }
+            },
+            {
+                "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+                "search_query": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+                "relevant_chunk_ids": [
+                    "chunk_7"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_8",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_7",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.5,
+                        "ndcg_at_3": 0.6309297535714575
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_8",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What factors determine whether an employee can work remotely?",
+                "search_query": "What factors determine whether an employee can work remotely?",
+                "relevant_chunk_ids": [
+                    "chunk_7"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_6",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_9",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_6",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "How should employees respond to a suspected phishing email?",
+                "search_query": "How should employees respond to a suspected phishing email?",
+                "relevant_chunk_ids": [
+                    "chunk_10"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_11",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_4",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_8",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What activities should a new employee complete during their first week?",
+                "search_query": "What activities should a new employee complete during their first week?",
+                "relevant_chunk_ids": [
+                    "chunk_11"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_2",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_7",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Who owns the handbook, and how frequently is it reviewed?",
+                "search_query": "Who owns the handbook, and how frequently is it reviewed?",
+                "relevant_chunk_ids": [
+                    "chunk_12"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_1",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_1",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_1",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            }
+        ],
+        "Expanded query": [
+            {
+                "question": "What should someone do if their job requires a schedule different from the standard one?",
+                "search_query": "What should someone do if their job requires a schedule different from the standard one?",
+                "relevant_chunk_ids": [
+                    "chunk_2"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_6",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_7",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_2",
+                            "chunk_6",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Through which system should staff record their daily attendance?",
+                "search_query": "Through which system should staff record their daily attendance?",
+                "relevant_chunk_ids": [
+                    "chunk_2",
+                    "chunk_3"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_2",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_2",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_2",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.6666666666666666,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "How early should planned casual leave be requested?",
+                "search_query": "How early should planned casual leave be requested?",
+                "relevant_chunk_ids": [
+                    "chunk_5"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_3",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_2",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_5",
+                            "chunk_3",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What should an employee do before booking non-refundable travel when planning time off?",
+                "search_query": "What should an employee do before booking non-refundable travel when planning time off?",
+                "relevant_chunk_ids": [
+                    "chunk_3"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_8",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_6",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_3",
+                            "chunk_8",
+                            "chunk_6"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What information should be included when reporting a technical problem to IT?",
+                "search_query": "What information should be included when reporting a technical problem to IT? laptop network account problem issue IT Help Desk support ticket short description error message",
+                "relevant_chunk_ids": [
+                    "chunk_4"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_4",
+                            "chunk_9",
+                            "chunk_10"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_4",
+                            "chunk_10",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_4",
+                            "chunk_10",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+                "search_query": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+                "relevant_chunk_ids": [
+                    "chunk_7"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_8",
+                            "chunk_9"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_8",
+                            "chunk_7",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 0.5,
+                        "ndcg_at_3": 0.6309297535714575
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_8",
+                            "chunk_4"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What factors determine whether an employee can work remotely?",
+                "search_query": "What factors determine whether an employee can work remotely?",
+                "relevant_chunk_ids": [
+                    "chunk_7"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_6",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_9",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_7",
+                            "chunk_6",
+                            "chunk_1"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "How should employees respond to a suspected phishing email?",
+                "search_query": "How should employees respond to a suspected phishing email?",
+                "relevant_chunk_ids": [
+                    "chunk_10"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_11",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_4",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_10",
+                            "chunk_8",
+                            "chunk_11"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "What activities should a new employee complete during their first week?",
+                "search_query": "What activities should a new employee complete during their first week?",
+                "relevant_chunk_ids": [
+                    "chunk_11"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_12",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_2",
+                            "chunk_7"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_11",
+                            "chunk_7",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            },
+            {
+                "question": "Who owns the handbook, and how frequently is it reviewed?",
+                "search_query": "Who owns the handbook, and how frequently is it reviewed? document owner People Operations document control review cycle annually annual review",
+                "relevant_chunk_ids": [
+                    "chunk_12"
+                ],
+                "methods": {
+                    "BM25": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_1",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Semantic": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_1",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    },
+                    "Hybrid RRF": {
+                        "top_3": [
+                            "chunk_12",
+                            "chunk_1",
+                            "chunk_8"
+                        ],
+                        "precision_at_3": 0.3333333333333333,
+                        "recall_at_3": 1.0,
+                        "mrr_at_3": 1.0,
+                        "ndcg_at_3": 1.0
+                    }
+                }
+            }
+        ]
+    }
+}

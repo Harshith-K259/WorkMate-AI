@@ -1,0 +1,73 @@
+
+--- Page 1 ---
+WorkMate AI - Sample Employee Handbook
+Page 1
+Employee Handbook
+Sample document for testing WorkMate AI PDF text extraction
+About this sample
+This fictional handbook contains sample workplace policies and onboarding information. It is
+designed for software testing and learning. It is not a real company's policy document and should not
+be treated as legal or employment advice.
+1. Welcome and Working Hours
+Welcome to Northstar Technologies. We are pleased to have you as part of our team. Our standard
+working schedule is Monday to Friday, from 9:30 AM to 6:00 PM. Employees should coordinate with
+their manager if their role requires a different schedule. A one-hour lunch break may be taken
+between 12:30 PM and 2:30 PM, subject to team coverage.
+2. Attendance and Communication
+Employees are expected to record attendance using the company's approved attendance system. If
+you expect to arrive late or need to be absent, inform your manager as early as possible. For planned
+time off, submit a request through the leave portal and wait for approval before making
+non-refundable travel arrangements.
+3. Employee Support
+For questions about payroll, contact the People Operations team at people-ops@example.test. For
+laptop, network, or account problems, create a ticket with the IT Help Desk. Include a short
+description of the issue and any relevant error message. Never share your password or one-time
+verification code with another person.
+
+--- Page 2 ---
+WorkMate AI - Sample Employee Handbook
+Page 2
+Leave and Benefits
+4. Leave Policy
+For this sample policy, full-time employees receive 12 casual leave days per calendar year. Casual
+leave is intended for personal matters and short-notice needs. Employees should request planned
+casual leave at least two working days in advance whenever possible. Approval depends on team
+requirements and the employee's available balance.
+Employees also receive 10 sick leave days per calendar year. If an illness requires an absence of
+more than two consecutive working days, the employee may be asked to provide supporting
+documentation in accordance with company procedures. Unused leave is handled according to the
+applicable company policy.
+5. Holidays and Remote Work
+The company publishes an annual holiday calendar at the beginning of each year. The calendar is
+available on the employee portal. Remote work may be permitted with manager approval, depending
+on the employee's role, project needs, and information-security requirements. Employees working
+remotely must use approved devices and secure network connections.
+6. Benefits and Payroll
+Payroll is normally processed on the last working day of each month. Employees should review their
+payslip and report discrepancies to People Operations within five working days. Details about
+insurance, reimbursements, and other benefits are maintained in the employee portal and may
+change when the company updates its benefits program.
+
+--- Page 3 ---
+WorkMate AI - Sample Employee Handbook
+Page 3
+Security and Onboarding
+7. Information Security
+Use strong, unique passwords and enable multi-factor authentication wherever it is available. Lock
+your computer when stepping away from your desk. Store company files only in approved locations.
+Do not upload confidential company information to personal cloud storage or unapproved AI tools.
+Report suspected phishing emails, lost devices, or accidental disclosure of company information to
+the IT Help Desk immediately. Do not attempt to investigate a security incident by deleting messages
+or altering files; preserve relevant information and follow the incident response instructions provided
+by the security team.
+8. New Employee Onboarding
+During the first week, new employees should complete account setup, review this handbook, meet
+their manager, and attend the team introduction session. During the first month, employees should
+complete role-specific training and discuss learning goals with their manager.
+A new employee can ask their assigned mentor for help understanding team processes, internal
+tools, and technical documentation. Training progress should be reviewed regularly so that the
+employee can receive guidance on topics that need more practice.
+9. Document Control
+Document owner: People Operations (fictional sample). Sample version: 1.0. Review cycle: annually.
+For a real organization, employees should always consult the latest approved policy source.
+End of sample handbook.

@@ -1,0 +1,31 @@
+question,expected_answerable,best_distance,predicted_answerable,outcome
+What are the company working hours?,True,0.923961,True,TRUE ACCEPT
+When can employees take their lunch break?,True,0.501958,True,TRUE ACCEPT
+How many sick leave days do employees receive?,True,0.358157,True,TRUE ACCEPT
+What should I do if my laptop stops working?,True,1.461102,True,TRUE ACCEPT
+How many casual leave days are provided?,True,0.54208,True,TRUE ACCEPT
+Who should I contact for payroll questions?,True,0.851604,True,TRUE ACCEPT
+Can employees work remotely?,True,0.736263,True,TRUE ACCEPT
+What is the company's stock market valuation?,False,1.848292,False,TRUE REJECTION
+What is the CEO's name?,False,1.643116,False,TRUE REJECTION
+What is the salary of a senior software developer?,False,1.632231,False,TRUE REJECTION
+What time does the workday begin?,True,0.859565,True,TRUE ACCEPT
+What time does the workday end?,True,0.884273,True,TRUE ACCEPT
+How long is the lunch break?,True,0.572295,True,TRUE ACCEPT
+During what time period can employees take lunch?,True,0.517213,True,TRUE ACCEPT
+How many days per year can employees take casual leave?,True,0.510559,True,TRUE ACCEPT
+How many days of sick leave are available annually?,True,0.463171,True,TRUE ACCEPT
+Which team handles laptop and network problems?,True,1.250327,True,TRUE ACCEPT
+What email address should I use for payroll queries?,True,1.071654,True,TRUE ACCEPT
+What security measures should employees use for their accounts?,True,1.07167,True,TRUE ACCEPT
+Is multi-factor authentication required or recommended?,True,1.272079,True,TRUE ACCEPT
+What is the company's official annual revenue?,False,1.595384,False,TRUE REJECTION
+How many employees work at the company?,False,1.204032,True,FALSE ACCEPT
+What is the company's office street address?,False,1.52653,False,TRUE REJECTION
+Who is the head of the engineering department?,False,1.520786,False,TRUE REJECTION
+What is the company's exact promotion policy?,False,1.53428,False,TRUE REJECTION
+What happens during employee onboarding?,True,0.713533,True,TRUE ACCEPT
+Are new employees assigned a mentor?,True,0.873732,True,TRUE ACCEPT
+What does the handbook say about document control?,True,0.854958,True,TRUE ACCEPT
+Can employees take sick leave on consecutive days?,True,0.503952,True,TRUE ACCEPT
+What supporting documentation may be requested for a long sick leave absence?,True,0.664275,True,TRUE ACCEPT

@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What should someone do if their job requires a schedule different from the standard one?",
+        "should_retrieve": true
+    },
+    {
+        "question": "Through which system should staff record their daily attendance?",
+        "should_retrieve": true
+    },
+    {
+        "question": "How early should planned casual leave be requested?",
+        "should_retrieve": true
+    },
+    {
+        "question": "What should an employee do before booking non-refundable travel when planning time off?",
+        "should_retrieve": true
+    },
+    {
+        "question": "What information should be included when reporting a technical problem to IT?",
+        "should_retrieve": true
+    },
+    {
+        "question": "When is monthly payroll processed, and how soon should a payslip discrepancy be reported?",
+        "should_retrieve": true
+    },
+    {
+        "question": "What factors determine whether an employee can work remotely?",
+        "should_retrieve": true
+    },
+    {
+        "question": "How should employees respond to a suspected phishing email?",
+        "should_retrieve": true
+    },
+    {
+        "question": "What activities should a new employee complete during their first week?",
+        "should_retrieve": true
+    },
+    {
+        "question": "Who owns the handbook, and how frequently is it reviewed?",
+        "should_retrieve": true
+    },
+    {
+        "question": "How many days of paid parental leave are provided?",
+        "should_retrieve": false
+    },
+    {
+        "question": "What is the company's overtime payment rate?",
+        "should_retrieve": false
+    },
+    {
+        "question": "How long is the employee probation period?",
+        "should_retrieve": false
+    },
+    {
+        "question": "What is the minimum resignation notice period?",
+        "should_retrieve": false
+    },
+    {
+        "question": "Which health insurance provider covers employees?",
+        "should_retrieve": false
+    }
+]
